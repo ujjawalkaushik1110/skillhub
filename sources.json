@@ -1,0 +1,688 @@
+{
+  "schema_version": 4,
+  "repositories": [
+    {
+      "id": "anthropics-skills",
+      "git_url": "https://github.com/anthropics/skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Anthropic Agent Skills examples. Some document skills are source-available rather than open source; check each license."
+    },
+    {
+      "id": "vercel-agent-skills",
+      "git_url": "https://github.com/vercel-labs/agent-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Vercel's official collection of agent skills."
+    },
+    {
+      "id": "microsoft-skills",
+      "git_url": "https://github.com/microsoft/skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Microsoft skills, primarily Azure and Microsoft AI SDK workflows."
+    },
+    {
+      "id": "github-awesome-copilot",
+      "git_url": "https://github.com/github/awesome-copilot.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "GitHub community collection; harvests directories with SKILL.md only."
+    },
+    {
+      "id": "anthropics-claude-plugins-official",
+      "git_url": "https://github.com/anthropics/claude-plugins-official.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Official Claude Code plugin catalog. Plugin contents and licenses vary; only folders containing SKILL.md are harvested."
+    },
+    {
+      "id": "obra-superpowers",
+      "git_url": "https://github.com/obra/superpowers.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Community skill/workflow collection. Review upstream license and scripts."
+    },
+    {
+      "id": "voltagent-awesome-agent-skills",
+      "git_url": "https://github.com/VoltAgent/awesome-agent-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Large curated index of official and community Agent Skills; used mainly to discover linked repositories."
+    },
+    {
+      "id": "composio-awesome-claude-skills",
+      "git_url": "https://github.com/ComposioHQ/awesome-claude-skills.git",
+      "branch": "master",
+      "enabled": true,
+      "notes": "Curated Claude skill collection/index; check individual licenses and compatibility."
+    },
+    {
+      "id": "composio-awesome-codex-skills",
+      "git_url": "https://github.com/composio-community/awesome-codex-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Codex skill collection/index; inspect upstream and license."
+    },
+    {
+      "id": "sickn-agentic-awesome-skills",
+      "git_url": "https://github.com/sickn33/agentic-awesome-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Large community collection/index. Treat as untrusted until reviewed."
+    },
+    {
+      "id": "hesreallyhim-awesome-claude-code",
+      "git_url": "https://github.com/hesreallyhim/awesome-claude-code.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Claude Code plugins, commands, hooks and skill resources; not every entry is a standalone Agent Skill."
+    },
+    {
+      "id": "wshobson-agents",
+      "git_url": "https://github.com/wshobson/agents.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Composable Claude Code agents, commands and skills; inspect the repository license and scripts."
+    },
+    {
+      "id": "voltagent-awesome-openclaw-skills",
+      "git_url": "https://github.com/VoltAgent/awesome-openclaw-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "OpenClaw skill index; skill package formats may differ from Agent Skills."
+    },
+    {
+      "id": "cline-skills",
+      "git_url": "https://github.com/cline/skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Cline-maintained portable Agent Skills collection; repo README states compatibility with several Agent Skills hosts.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "kepano-obsidian-skills",
+      "git_url": "https://github.com/kepano/obsidian-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Obsidian workflow skills; review individual files and license.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "muratcankoylan-context-engineering-skills",
+      "git_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Context engineering and agent design skills; review source before enabling.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "coreyhaines-marketing-skills",
+      "git_url": "https://github.com/coreyhaines31/marketingskills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Marketing, CRO, SEO and growth skills; useful for agency workflows.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "czlonkowski-n8n-skills",
+      "git_url": "https://github.com/czlonkowski/n8n-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "n8n workflow creation and validation skills.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "orchestra-ai-research-skills",
+      "git_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "AI research and engineering skills for coding agents.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "antfu-skills",
+      "git_url": "https://github.com/antfu/skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Community skill collection from Anthony Fu.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "timescale-pg-aiguide",
+      "git_url": "https://github.com/timescale/pg-aiguide.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "PostgreSQL guidance for AI coding agents; verify exact skill format and license.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "devanasolver-awesome-agent-skills",
+      "git_url": "https://github.com/devanasolver/awesome-agent-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Curated GitHub directory of Agent Skills; also used as a link discovery index.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "morluto-rea-agent-mcp-ecosystem",
+      "git_url": "https://github.com/morluto/rea-agent-mcp-ecosystem.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Broad Claude Code/MCP ecosystem index; treat listed repositories as candidates, not vetted dependencies.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "composio-awesome-claude-plugins",
+      "git_url": "https://github.com/ComposioHQ/awesome-claude-plugins.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Claude Code plugins, hooks and workflow index; not all entries are standalone skills.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "modelcontextprotocol-servers",
+      "git_url": "https://github.com/modelcontextprotocol/servers.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Official MCP reference servers. Kept as a tool-server source, not imported as Agent Skills unless SKILL.md exists. This is primarily a platform/tooling repository and is disabled for automatic cloning to avoid large unnecessary downloads; enable manually if needed.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "punkpeye-awesome-mcp-servers",
+      "git_url": "https://github.com/punkpeye/awesome-mcp-servers.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Community-curated MCP server index; entries are not Agent Skills.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "wong2-awesome-mcp-servers",
+      "git_url": "https://github.com/wong2/awesome-mcp-servers.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Community MCP server index; review repository activity and permissions.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "openai-cookbook",
+      "git_url": "https://github.com/openai/openai-cookbook.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "OpenAI examples and recipes; imported only where valid SKILL.md folders exist. This is primarily a platform/tooling repository and is disabled for automatic cloning to avoid large unnecessary downloads; enable manually if needed.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "google-gemini-gemini-cli",
+      "git_url": "https://github.com/google-gemini/gemini-cli.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Gemini CLI source and documentation; used as a platform/extension discovery source, not assumed to be a skills repo. This is primarily a platform/tooling repository and is disabled for automatic cloning to avoid large unnecessary downloads; enable manually if needed.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "qwenlm-qwen-code",
+      "git_url": "https://github.com/QwenLM/qwen-code.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Qwen Code source, extensions and skills documentation. This is primarily a platform/tooling repository and is disabled for automatic cloning to avoid large unnecessary downloads; enable manually if needed.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "vercel-skills-cli",
+      "git_url": "https://github.com/vercel-labs/skills.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Vercel Skills CLI and supported agent adapters; contains installer code, not simply a skill pack. This is primarily a platform/tooling repository and is disabled for automatic cloning to avoid large unnecessary downloads; enable manually if needed.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "google-gemini-cli-extensions-topic",
+      "git_url": "https://github.com/topics/gemini-cli-extension.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "GitHub topic URL is not a cloneable repository; disabled as a repository source and listed as a discovery directory instead.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "anthropic-claude-code",
+      "git_url": "https://github.com/anthropics/claude-code.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Claude Code platform repository; source availability and clone access may vary; use as documentation discovery only. This is primarily a platform/tooling repository and is disabled for automatic cloning to avoid large unnecessary downloads; enable manually if needed.",
+      "source_role": "tooling-or-skills-candidate"
+    },
+    {
+      "id": "google-agent-skills",
+      "git_url": "https://github.com/google/skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Official Google Agent Skills for Google products and technologies; contains portable SKILL.md folders.",
+      "source_role": "official-skill-collection"
+    },
+    {
+      "id": "huggingface-agent-skills",
+      "git_url": "https://github.com/huggingface/skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Official Hugging Face Agent Skills for Hub workflows, datasets, model training, evaluation and Gradio.",
+      "source_role": "official-skill-collection"
+    },
+    {
+      "id": "skillme-open-skill-catalog",
+      "git_url": "https://github.com/SkillMedev/skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Public Skill Me skill collection; inspect per-skill license and provenance before use.",
+      "source_role": "community-skill-collection"
+    },
+    {
+      "id": "emmraan-agent-skills",
+      "git_url": "https://github.com/Emmraan/agent-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Community aggregate of 180+ SKILL.md modules; verify upstream licenses and third-party attributions.",
+      "source_role": "community-skill-collection"
+    },
+    {
+      "id": "junminhong-awesome-agent-skills",
+      "git_url": "https://github.com/junminhong/awesome-agent-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Links-only curated directory of skills, collections and tooling; listed projects retain their own licenses.",
+      "source_role": "links-only-index"
+    },
+    {
+      "id": "janpopovic-awesome-agent-skills",
+      "git_url": "https://github.com/janpopovic/awesome-agent-skills-1.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Curated list of Agent Skills organized by use case; treat as index and verify each upstream source.",
+      "source_role": "links-only-index"
+    },
+    {
+      "id": "sandy4321-awesome-agent-skills",
+      "git_url": "https://github.com/Sandy4321/awesome-agent-skills-july2026.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Curated list claiming 1,000+ skills; entries are candidate links, not a license-cleared bundle.",
+      "source_role": "links-only-index"
+    },
+    {
+      "id": "trailofbits-skills-curated",
+      "git_url": "https://github.com/trailofbits/skills-curated.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Security-focused curated agent skills. Inspect per-skill license and content before use."
+    },
+    {
+      "id": "kdense-scientific-skills",
+      "git_url": "https://github.com/K-Dense-AI/claude-scientific-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Scientific research skills collection. Large content set; review domain-specific claims and licenses."
+    },
+    {
+      "id": "numman-ali-n-skills",
+      "git_url": "https://github.com/numman-ali/n-skills.git",
+      "branch": "main",
+      "enabled": true,
+      "notes": "Cross-agent skills and plugin marketplace. Validate folder format and upstream license."
+    },
+    {
+      "id": "anthropic-knowledge-work-plugins",
+      "git_url": "https://github.com/anthropics/knowledge-work-plugins.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Official Anthropic knowledge-work plugin bundles; disabled by default because this repository contains plugins beyond standalone skills."
+    },
+    {
+      "id": "anthropic-financial-services",
+      "git_url": "https://github.com/anthropics/financial-services.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Specialized financial-services agents/skills/connectors. Disabled by default; review scope, accuracy and licensing."
+    },
+    {
+      "id": "openai-codex-plugins",
+      "git_url": "https://github.com/openai/plugins.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Codex plugin examples/marketplace source; disabled by default because plugin bundles are not all standalone Agent Skills."
+    },
+    {
+      "id": "cursor-official-plugins",
+      "git_url": "https://github.com/cursor/plugins.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Cursor official plugin repository. Catalogued separately; not every plugin is an Agent Skill."
+    },
+    {
+      "id": "cursor-community-plugins",
+      "git_url": "https://github.com/cursor/community-plugins.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Cursor community plugin catalog; manual review before use."
+    },
+    {
+      "id": "davepoon-buildwithclaude",
+      "git_url": "https://github.com/davepoon/buildwithclaude.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Claude Code skills, agents, commands and hooks marketplace; disabled by default pending format/license review."
+    },
+    {
+      "id": "awesome-coding-agent-skills",
+      "git_url": "https://github.com/Abdalkaderdev/awesome-coding-agent-skills.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Cross-agent skill/plugin index; disabled because it is an index rather than an authoritative skill source."
+    },
+    {
+      "id": "awesome-agent-skills-directories",
+      "git_url": "https://github.com/vawe-hq/awesome-agent-skills-directories.git",
+      "branch": "main",
+      "enabled": false,
+      "notes": "Directory of skill registries and marketplaces; use for discovery, not direct skill import."
+    }
+  ],
+  "discovery_catalogs": [
+    {
+      "name": "skills.sh",
+      "url": "https://skills.sh/",
+      "kind": "directory and search for published skills"
+    },
+    {
+      "name": "VoltAgent Awesome Agent Skills",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "kind": "curated index of community and official skill sources"
+    },
+    {
+      "name": "Agent Skills standard",
+      "url": "https://agentskills.io/",
+      "kind": "open format specification and ecosystem directory"
+    },
+    {
+      "name": "Vercel skills CLI",
+      "url": "https://github.com/vercel-labs/skills",
+      "kind": "installer for many coding agents"
+    },
+    {
+      "name": "Composio Awesome Claude Skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "kind": "curated index of Claude skills"
+    },
+    {
+      "name": "Composio Awesome Codex Skills",
+      "url": "https://github.com/composio-community/awesome-codex-skills",
+      "kind": "curated index of Codex skills"
+    },
+    {
+      "name": "sickn33 Agentic Awesome Skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "kind": "large community skills collection and index"
+    },
+    {
+      "name": "Awesome Claude Code",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code",
+      "kind": "curated index of Claude Code plugins, hooks, commands and skills"
+    },
+    {
+      "name": "wshobson Agents",
+      "url": "https://github.com/wshobson/agents",
+      "kind": "collection of agents, commands and skills"
+    },
+    {
+      "name": "Awesome OpenClaw Skills",
+      "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+      "kind": "OpenClaw skills index; format may differ from Agent Skills"
+    },
+    {
+      "name": "Google Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "kind": "official Gemini CLI codebase and skill documentation"
+    },
+    {
+      "name": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "kind": "official Qwen Code codebase and skill documentation"
+    },
+    {
+      "name": "SkillCellar public catalog",
+      "url": "https://skillcellar.com/skills",
+      "kind": "third-party aggregated public catalog; indexed entries are not necessarily reviewed or redistributable"
+    },
+    {
+      "name": "Awesome Agent Skills (devanasolver)",
+      "url": "https://github.com/devanasolver/awesome-agent-skills",
+      "kind": "curated use-case index across coding agents"
+    },
+    {
+      "name": "REA Agent/MCP ecosystem",
+      "url": "https://github.com/morluto/rea-agent-mcp-ecosystem",
+      "kind": "ecosystem index of skills, plugins, MCP servers and tools"
+    },
+    {
+      "name": "Cline Skills",
+      "url": "https://github.com/cline/skills",
+      "kind": "maintainer-published standard Agent Skills collection"
+    },
+    {
+      "name": "Obsidian Skills",
+      "url": "https://github.com/kepano/obsidian-skills",
+      "kind": "app-specific skills for Obsidian"
+    },
+    {
+      "name": "Context Engineering Skills",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "kind": "context engineering and agent architecture skills"
+    },
+    {
+      "name": "Marketing Skills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "kind": "marketing, SEO, CRO and growth skill collection"
+    },
+    {
+      "name": "n8n Skills",
+      "url": "https://github.com/czlonkowski/n8n-skills",
+      "kind": "workflow automation and n8n skill collection"
+    },
+    {
+      "name": "AI Research Skills",
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
+      "kind": "AI research and engineering skills"
+    },
+    {
+      "name": "GitHub Agent Skills topic",
+      "url": "https://github.com/topics/agent-skills",
+      "kind": "dynamic topic discovery; not a guarantee of standard-compatible content"
+    },
+    {
+      "name": "Claude Skills topic",
+      "url": "https://github.com/topics/claude-skills",
+      "kind": "dynamic GitHub topic for skills and Claude workflows"
+    },
+    {
+      "name": "Codex Skills topic",
+      "url": "https://github.com/topics/codex-skills",
+      "kind": "dynamic GitHub topic for Codex skills"
+    },
+    {
+      "name": "OpenClaw Skills topic",
+      "url": "https://github.com/topics/openclaw-skills",
+      "kind": "dynamic topic; OpenClaw package formats may differ"
+    },
+    {
+      "name": "MCP Servers topic",
+      "url": "https://github.com/topics/mcp-server",
+      "kind": "dynamic discovery of MCP server repositories"
+    },
+    {
+      "name": "Gemini CLI Extensions topic",
+      "url": "https://github.com/topics/gemini-cli-extension",
+      "kind": "dynamic discovery of Gemini CLI extensions"
+    },
+    {
+      "name": "Official GitHub Copilot customization docs",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills",
+      "kind": "official skills, instructions and custom agents information"
+    },
+    {
+      "name": "VS Code Agent Skills docs",
+      "url": "https://code.visualstudio.com/docs/agent-customization/agent-skills",
+      "kind": "official skill format, marketplace and supported sources"
+    },
+    {
+      "name": "OpenAI/Codex Skills docs",
+      "url": "https://learn.chatgpt.com/docs/customization/overview",
+      "kind": "official Codex and ChatGPT skills, plugins and shared locations"
+    },
+    {
+      "name": "Kiro Skills and Powers docs",
+      "url": "https://kiro.dev/docs/skills/",
+      "kind": "portable skills plus Kiro-specific steering and Powers bundles"
+    },
+    {
+      "name": "Pi extensions docs",
+      "url": "https://docs.pi.dev/latest/extensions",
+      "kind": "Pi extension package ecosystem; extensions run with agent process privileges"
+    },
+    {
+      "name": "Google Agent Skills",
+      "url": "https://github.com/google/skills",
+      "kind": "official Agent Skills for Google technologies; direct SKILL.md collection"
+    },
+    {
+      "name": "Hugging Face Agent Skills",
+      "url": "https://github.com/huggingface/skills",
+      "kind": "official AI/ML and Hub workflow skill collection; hf CLI can manage skills"
+    },
+    {
+      "name": "Skill Me public skill catalog",
+      "url": "https://skillme.dev/",
+      "kind": "third-party hosted skill and pack directory; inspect files and license before install"
+    },
+    {
+      "name": "Skill Me GitHub collection",
+      "url": "https://github.com/SkillMedev/skills",
+      "kind": "community-hosted portable skills; upstream claims MIT license for its own hosted content"
+    },
+    {
+      "name": "Emmraan Agent Skills",
+      "url": "https://github.com/Emmraan/agent-skills",
+      "kind": "community collection of 180+ SKILL.md documents; verify third-party provenance"
+    },
+    {
+      "name": "Junminhong Awesome Agent Skills",
+      "url": "https://github.com/junminhong/awesome-agent-skills",
+      "kind": "links-only directory of skills, collections and integrations"
+    },
+    {
+      "name": "Janpopovic Awesome Agent Skills",
+      "url": "https://github.com/janpopovic/awesome-agent-skills-1",
+      "kind": "curated list organized by use case with project/license notes"
+    },
+    {
+      "name": "Sandy4321 Awesome Agent Skills",
+      "url": "https://github.com/Sandy4321/awesome-agent-skills-july2026",
+      "kind": "curated directory claiming 1,000+ Agent Skills; verify each upstream"
+    },
+    {
+      "name": "Hugging Face Skills documentation",
+      "url": "https://huggingface.co/docs/hub/agents-skills",
+      "kind": "official install guide, skill list and supported client integration notes"
+    },
+    {
+      "name": "Claude unified Skills/Connectors/Plugins directory",
+      "url": "https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory",
+      "kind": "first-party in-product directory; cloud/account UI distribution"
+    },
+    {
+      "name": "Claude plugin submission portal",
+      "url": "https://claude.ai/directory/manage",
+      "kind": "first-party portal for third-party plugin submissions; marketplace repo now mainly Anthropic-owned plugins"
+    },
+    {
+      "name": "Cursor Marketplace",
+      "url": "https://cursor.com/marketplace",
+      "kind": "official marketplace for plugins, automations and agent templates"
+    },
+    {
+      "name": "GitHub Copilot plugin marketplace docs",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-the-ide/customize-copilot/extend-copilot-with-tools-and-context/using-plugins",
+      "kind": "first-party install from marketplace, Git repository or local folder"
+    },
+    {
+      "name": "Kiro Powers marketplace",
+      "url": "https://kiro.dev/powers/",
+      "kind": "first-party installable bundles of MCP tools, skills and knowledge"
+    },
+    {
+      "name": "JetBrains Junie Agent Skills docs",
+      "url": "https://junie.jetbrains.com/docs/agent-skills.html",
+      "kind": "global, project, .agents/skills and custom skill locations"
+    },
+    {
+      "name": "Gemini CLI Agent Skills docs",
+      "url": "https://geminicli.com/docs/cli/using-agent-skills/",
+      "kind": "official on-demand Agent Skills support in Gemini CLI"
+    },
+    {
+      "name": "Awesome Coding Agent Skills (multi-harness)",
+      "url": "https://github.com/Abdalkaderdev/awesome-coding-agent-skills",
+      "kind": "curated GitHub index; skill and plugin links"
+    },
+    {
+      "name": "Awesome Agent Skills Directories",
+      "url": "https://github.com/vawe-hq/awesome-agent-skills-directories",
+      "kind": "registry and marketplace directory index"
+    },
+    {
+      "name": "Trail of Bits Curated Skills",
+      "url": "https://github.com/trailofbits/skills-curated",
+      "kind": "security-focused skill collection"
+    },
+    {
+      "name": "K-Dense Scientific Agent Skills",
+      "url": "https://github.com/K-Dense-AI/claude-scientific-skills",
+      "kind": "domain-specific scientific skills"
+    },
+    {
+      "name": "n-skills marketplace",
+      "url": "https://github.com/numman-ali/n-skills",
+      "kind": "multi-agent skill/plugin marketplace"
+    },
+    {
+      "name": "OpenAI Codex Plugins",
+      "url": "https://github.com/openai/plugins",
+      "kind": "official plugin examples; not all standalone skills"
+    },
+    {
+      "name": "Cursor official plugins",
+      "url": "https://github.com/cursor/plugins",
+      "kind": "official IDE plugin repository"
+    },
+    {
+      "name": "Cursor community plugins",
+      "url": "https://github.com/cursor/community-plugins",
+      "kind": "community IDE plugin repository"
+    },
+    {
+      "name": "Anthropic Knowledge Work Plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "kind": "official role-based plugin bundles"
+    },
+    {
+      "name": "Anthropic Financial Services Plugins",
+      "url": "https://github.com/anthropics/financial-services",
+      "kind": "official specialist plugin collection"
+    }
+  ],
+  "discovery_notes": {
+    "coverage": "Broad but incomplete and updateable. SkillsHub searches the skills.sh registry, configured curated GitHub indexes, GitHub repository metadata and selected first-party skill collections. It cannot enumerate the entire public internet, private repositories, all marketplace APIs or unindexed content.",
+    "repo_count": 40,
+    "index_count": 48,
+    "warning": "Directories, Git repositories and marketplace listings are discovery candidates. Some are index-only, docs, MCP/plugin/platform repos, or contain mixed third-party material. Only folders with valid SKILL.md metadata are imported as Agent Skills.",
+    "license": "Publicly visible does not mean open-source or redistributable. Check repository and nested skill license, author attribution, third-party dependencies and content policy before promotion."
+  }
+}

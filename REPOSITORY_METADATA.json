@@ -1,0 +1,19 @@
+{
+  "repository": "ujjawalkaushik1110/skillhub",
+  "homepage": "https://github.com/ujjawalkaushik1110/skillhub",
+  "description": "A local-first hub to discover, review, organize and share AI Agent Skills across coding agents, terminals, IDEs and AI tools.",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "skills-manager",
+    "claude-code",
+    "openai-codex",
+    "qwen-code",
+    "gemini-cli",
+    "opencode",
+    "mcp"
+  ],
+  "default_branch": "main",
+  "publishing_entrypoint": "PUBLISH_TO_GITHUB.bat"
+}

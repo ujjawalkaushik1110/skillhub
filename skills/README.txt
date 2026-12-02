@@ -1,0 +1,1 @@
+Place custom skill folders here. Each skill needs a SKILL.md with valid name and description frontmatter. SkillsHub-managed imported folders are rebuilt during sync; add your own skills as separate folders.

@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-02",
+  "coverage_notice": "No public index contains every skill, app, plugin or MCP server. This catalog mixes APIs, first-party marketplaces, Git repositories, static indexes and docs; each has different retrieval limits.",
+  "skill_registries": [
+    {
+      "name": "skills.sh API",
+      "url": "https://skills.sh/docs/api",
+      "api": "https://skills.sh/api/v1/skills",
+      "mode": "live-api",
+      "supports": "Paginated all-time/trending/hot lists, semantic/fuzzy search, official curated list, detail file trees, audit endpoint.",
+      "limit": "Unfiltered all-time feed documents a 100,000-row serving window. The API may require Vercel OIDC for authenticated higher-limit usage.",
+      "downloader": "scripts/registry_sync.py scan and download-skills"
+    },
+    {
+      "name": "SkillCellar",
+      "url": "https://skillcellar.com/skills",
+      "mode": "web-directory",
+      "supports": "Aggregated public skill index with curated and GitHub-indexed entries.",
+      "limit": "Third-party index; indexed skills are not necessarily reviewed or license-cleared."
+    },
+    {
+      "name": "Agent Skills standard",
+      "url": "https://agentskills.io/specification",
+      "mode": "specification",
+      "supports": "Portable SKILL.md file format and directory structure; not a registry."
+    },
+    {
+      "name": "GitHub public repository metadata search",
+      "url": "https://docs.github.com/en/rest/search/search#search-repositories",
+      "mode": "live-api-via-discovery-engine",
+      "supports": "Search repository metadata, README text, names and descriptions. Does not guarantee source-code-wide search for SKILL.md."
+    },
+    {
+      "name": "GitHub topics",
+      "url": "https://github.com/topics/agent-skills",
+      "mode": "dynamic-web-directory",
+      "supports": "Topic based repository discovery; topic membership can be noisy or stale."
+    },
+    {
+      "name": "Google Agent Skills",
+      "url": "https://github.com/google/skills",
+      "mode": "git-repository",
+      "supports": "First-party skills for Google products and cloud/AI workflows."
+    },
+    {
+      "name": "Hugging Face Agent Skills",
+      "url": "https://github.com/huggingface/skills",
+      "mode": "git-repository-and-hf-cli",
+      "supports": "First-party skills for Hub, datasets, model training, evaluation and Gradio."
+    },
+    {
+      "name": "Skill Me",
+      "url": "https://skillme.dev/",
+      "mode": "third-party-directory",
+      "supports": "Community hosted catalog; review each skill and license."
+    },
+    {
+      "name": "Emmraan Agent Skills",
+      "url": "https://github.com/Emmraan/agent-skills",
+      "mode": "git-repository",
+      "supports": "Community bundle of SKILL.md files with third-party provenance caveats."
+    },
+    {
+      "name": "Junminhong Awesome Agent Skills",
+      "url": "https://github.com/junminhong/awesome-agent-skills",
+      "mode": "curated-links-index",
+      "supports": "Links-only catalog, not a package registry."
+    },
+    {
+      "name": "Janpopovic Awesome Agent Skills",
+      "url": "https://github.com/janpopovic/awesome-agent-skills-1",
+      "mode": "curated-links-index",
+      "supports": "Project/license-conscious collection list."
+    },
+    {
+      "name": "Sandy4321 Awesome Agent Skills",
+      "url": "https://github.com/Sandy4321/awesome-agent-skills-july2026",
+      "mode": "curated-links-index",
+      "supports": "Large curated list, verify the upstream source for each item."
+    },
+    {
+      "name": "Agent Plugins Directory",
+      "url": "https://agentpluginsdirectory.com/marketplace",
+      "mode": "web-directory",
+      "supports": "Agent Plugins 1.0.0 schema listings for skill/plugin/MCP bundles; schema validation does not prove runtime safety or universal compatibility.",
+      "downloader": "Catalog only; no official bulk API adapter currently configured."
+    },
+    {
+      "name": "MetaHub Registry",
+      "url": "https://registry.metahub.ai/",
+      "mode": "external-registry-and-installer",
+      "supports": "Skills, plugins, MCP servers and agents; advertises multi-harness installation and commit-pinned artifacts.",
+      "downloader": "Catalog only; inspect its CLI, terms, telemetry and install targets before choosing it as an alternate source."
+    },
+    {
+      "name": "HOL Plugin Registry",
+      "url": "https://hol.org/plugins",
+      "mode": "web-directory",
+      "supports": "Agent plugins and MCP catalog with scanner signals and trust-score methodology.",
+      "downloader": "Catalog only; scanner score is not a security guarantee."
+    },
+    {
+      "name": "KitScout",
+      "url": "https://kitscout.dev/",
+      "mode": "web-directory",
+      "supports": "Searches MCP servers, Claude Code plugins and public Agent Skills; marks records as untested until executed.",
+      "downloader": "Catalog only; no bulk adapter configured."
+    },
+    {
+      "name": "Skills Playground",
+      "url": "https://skillsplayground.com/",
+      "mode": "web-directory",
+      "supports": "Public skill and MCP directories with category browsing.",
+      "downloader": "Catalog only; validate source links and freshness independently."
+    },
+    {
+      "name": "Harness Hub",
+      "url": "https://www.harness-hub.org/skills?type=plugin",
+      "mode": "web-directory",
+      "supports": "Cross-harness skills/plugins catalog with ecosystem and license labels.",
+      "downloader": "Catalog only; check the upstream repository and license before importing."
+    },
+    {
+      "name": "Ext Ops Panel",
+      "url": "https://extops.dev/plugins",
+      "mode": "cross-marketplace-index",
+      "supports": "Aggregated plugin marketplace inventory across multiple storefronts.",
+      "downloader": "Catalog only; marketplace counts overlap and must not be summed as unique plugins."
+    },
+    {
+      "name": "Skill directories guide (skill-sets.md)",
+      "url": "https://skill-sets.md/articles/find-all-ai-skills-directories/",
+      "mode": "directory-of-directories",
+      "supports": "Editorial directory of skills registries and marketplaces.",
+      "downloader": "Discovery reference only; links need independent validation."
+    },
+    {
+      "name": "Vawe Agent Skills Directory List",
+      "url": "https://github.com/vawe-hq/awesome-agent-skills-directories",
+      "mode": "GitHub-directory-index",
+      "supports": "Registry/marketplace URLs, listing requirements and submission information.",
+      "downloader": "README links can be crawled as candidates; downstream repositories are not trusted automatically."
+    }
+  ],
+  "mcp_registries": [
+    {
+      "name": "Official MCP Registry",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "api": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "mode": "live-api",
+      "supports": "Latest-version metadata, search and cursor-based incremental synchronization.",
+      "downloader": "scripts/registry_sync.py scan",
+      "notice": "Metadata only; this does not install or execute server packages."
+    },
+    {
+      "name": "Glama",
+      "url": "https://glama.ai/mcp/servers",
+      "mode": "web-directory",
+      "supports": "MCP server discovery and metadata."
+    },
+    {
+      "name": "Smithery",
+      "url": "https://smithery.ai/",
+      "mode": "web-directory",
+      "supports": "MCP server discovery and hosted deployment."
+    },
+    {
+      "name": "PulseMCP",
+      "url": "https://pulsemcp.com/",
+      "mode": "web-directory",
+      "supports": "MCP server directory."
+    },
+    {
+      "name": "mcp.so",
+      "url": "https://mcp.so/",
+      "mode": "web-directory",
+      "supports": "Community MCP server index."
+    },
+    {
+      "name": "MCPServers.org",
+      "url": "https://mcpservers.org/",
+      "mode": "web-directory",
+      "supports": "MCP server catalog and guides."
+    }
+  ],
+  "plugin_and_extension_directories": [
+    {
+      "name": "Anthropic Claude Code official plugins",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "mode": "GitHub marketplace repository"
+    },
+    {
+      "name": "VS Code Agent Customizations",
+      "url": "https://code.visualstudio.com/docs/agent-customization/agent-skills",
+      "mode": "official documentation and marketplace"
+    },
+    {
+      "name": "Qwen Code Extensions",
+      "url": "https://qwenlm.github.io/qwen-code-docs/en/users/extension/introduction/",
+      "mode": "official extension ecosystem"
+    },
+    {
+      "name": "Gemini CLI extensions",
+      "url": "https://github.com/topics/gemini-cli-extension",
+      "mode": "GitHub topic index"
+    },
+    {
+      "name": "Roo Code Marketplace",
+      "url": "https://roocodeinc.github.io/Roo-Code/features/marketplace/",
+      "mode": "official marketplace documentation"
+    },
+    {
+      "name": "Kiro Powers",
+      "url": "https://kiro.dev/docs/powers/",
+      "mode": "official marketplace and package format"
+    },
+    {
+      "name": "Pi extensions",
+      "url": "https://docs.pi.dev/latest/extensions",
+      "mode": "official extension documentation"
+    },
+    {
+      "name": "Claude Unified Directory",
+      "url": "https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory",
+      "mode": "first-party-marketplace",
+      "supports": "Skills, connectors and plugins directory in Claude."
+    },
+    {
+      "name": "Cursor Marketplace",
+      "url": "https://cursor.com/marketplace",
+      "mode": "first-party-marketplace",
+      "supports": "Plugins, automations and agent templates."
+    },
+    {
+      "name": "GitHub Copilot Plugins",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-the-ide/customize-copilot/extend-copilot-with-tools-and-context/using-plugins",
+      "mode": "first-party-plugin-marketplace",
+      "supports": "Install from marketplace, Git or local directory."
+    },
+    {
+      "name": "Kiro Powers",
+      "url": "https://kiro.dev/powers/",
+      "mode": "first-party-power-marketplace",
+      "supports": "MCP, skills, steering and hooks bundles."
+    },
+    {
+      "name": "JetBrains Junie Skills",
+      "url": "https://junie.jetbrains.com/docs/agent-skills.html",
+      "mode": "first-party-agent-skills",
+      "supports": "Skill paths, custom locations and extensions."
+    },
+    {
+      "name": "Gemini CLI Agent Skills",
+      "url": "https://geminicli.com/docs/cli/using-agent-skills/",
+      "mode": "first-party-cli-skills",
+      "supports": "Native on-demand Agent Skills."
+    },
+    {
+      "name": "Hugging Face Skills",
+      "url": "https://huggingface.co/docs/hub/agents-skills",
+      "mode": "first-party-agent-skills",
+      "supports": "Official hf skills install and marketplace guidance."
+    },
+    {
+      "name": "Agent Plugins Directory",
+      "url": "https://agentpluginsdirectory.com/marketplace",
+      "mode": "Agent Plugins schema directory"
+    },
+    {
+      "name": "MetaHub Registry",
+      "url": "https://registry.metahub.ai/",
+      "mode": "cross-agent skills/plugins/MCP registry"
+    },
+    {
+      "name": "HOL Plugin Registry",
+      "url": "https://hol.org/plugins",
+      "mode": "plugin and MCP directory with trust signals"
+    },
+    {
+      "name": "KitScout",
+      "url": "https://kitscout.dev/",
+      "mode": "MCP and skill search directory"
+    },
+    {
+      "name": "Skills Playground",
+      "url": "https://skillsplayground.com/",
+      "mode": "skill and MCP directory"
+    },
+    {
+      "name": "Harness Hub",
+      "url": "https://www.harness-hub.org/skills?type=plugin",
+      "mode": "cross-harness plugin/skill directory"
+    },
+    {
+      "name": "Ext Ops Panel",
+      "url": "https://extops.dev/plugins",
+      "mode": "cross-marketplace plugin index"
+    },
+    {
+      "name": "OpenAI Codex Plugins",
+      "url": "https://developers.openai.com/codex/plugins/",
+      "mode": "official Codex plugin documentation and marketplace repository"
+    },
+    {
+      "name": "Cursor Official Plugins",
+      "url": "https://github.com/cursor/plugins",
+      "mode": "official Cursor plugins repository"
+    },
+    {
+      "name": "Trail of Bits Curated Skills",
+      "url": "https://github.com/trailofbits/skills-curated",
+      "mode": "security-focused curated skill source"
+    }
+  ],
+  "automation_and_tool_directories": [
+    {
+      "name": "n8n Integrations",
+      "url": "https://n8n.io/integrations/",
+      "mode": "workflow-node directory"
+    },
+    {
+      "name": "Composio",
+      "url": "https://composio.dev/",
+      "mode": "managed app and API integrations"
+    },
+    {
+      "name": "Pipedream",
+      "url": "https://pipedream.com/",
+      "mode": "API integrations and MCP"
+    },
+    {
+      "name": "Zapier MCP",
+      "url": "https://zapier.com/mcp",
+      "mode": "MCP integration gateway"
+    },
+    {
+      "name": "Activepieces",
+      "url": "https://www.activepieces.com/",
+      "mode": "open workflow connector ecosystem"
+    }
+  ]
+}

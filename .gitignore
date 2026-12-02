@@ -1,0 +1,62 @@
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local SkillsHub state and generated output
+feedback.json
+catalog.json
+exports/
+integrations/
+backups/
+.publish/
+*.log
+logs/*
+!logs/.gitkeep
+
+# Downloaded upstream working trees and generated registry snapshots
+sources/*
+!sources/.gitkeep
+registries/*
+!registries/.gitkeep
+incoming/*
+!incoming/.gitkeep
+!incoming/skills-sh/
+incoming/skills-sh/*
+!incoming/skills-sh/.gitkeep
+
+# Keep the built-in contributor skill only. Imported/downloaded skills can have
+# separate licenses or private content; they stay local unless explicitly curated.
+skills/*
+!skills/README.txt
+!skills/skillshub-contributor-guide/
+!skills/skillshub-contributor-guide/**
+
+# Local tool/editor artifacts and credentials
+node_modules/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.pem
+*.p12
+*.pfx
+*.key
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Large local model/data artifacts (do not push to normal Git history)
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.sqlite
+*.sqlite3
+*.db

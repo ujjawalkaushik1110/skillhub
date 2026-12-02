@@ -1,0 +1,2137 @@
+{
+  "schema_version": 3,
+  "checked_on": "2026-12-02",
+  "description": "Curated ecosystem inventory of AI apps, coding agents, desktop clients, model providers, skill package managers, automation platforms and runtimes. Most entries are not skill hosts; see integration field and notes.",
+  "categories": [
+    {
+      "id": "terminal_agents",
+      "label": "Terminal / CLI coding agents",
+      "apps": [
+        {
+          "name": "Claude Code",
+          "agent_id": "claude-code",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://www.anthropic.com/claude-code",
+          "docs": "https://code.claude.com/docs/en/skills",
+          "install": "https://code.claude.com/docs/en/quickstart",
+          "notes": "Native filesystem skills; global ~/.claude/skills and project .claude/skills."
+        },
+        {
+          "name": "OpenAI Codex CLI",
+          "agent_id": "codex",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://openai.com/codex/",
+          "docs": "https://developers.openai.com/codex/skills/",
+          "install": "https://developers.openai.com/codex/cli/",
+          "notes": "Agent Skills support; Vercel installer uses the shared .agents/skills convention."
+        },
+        {
+          "name": "Qwen Code",
+          "agent_id": "qwen-code",
+          "kind": "coding-agent",
+          "integration": "native-custom-directory",
+          "website": "https://qwenlm.github.io/qwen-code-docs/",
+          "docs": "https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/",
+          "install": "https://qwenlm.github.io/qwen-code-docs/",
+          "notes": "Native skills; ~/.qwen/skills, ~/.agents/skills, and configurable skills.directories."
+        },
+        {
+          "name": "Gemini CLI",
+          "agent_id": "gemini-cli",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://github.com/google-gemini/gemini-cli",
+          "docs": "https://geminicli.com/docs/cli/using-agent-skills/",
+          "install": "https://geminicli.com/docs/",
+          "notes": "Native skills; ~/.gemini/skills and ~/.agents/skills."
+        },
+        {
+          "name": "OpenCode",
+          "agent_id": "opencode",
+          "kind": "coding-agent",
+          "integration": "native-configurable-directory",
+          "website": "https://opencode.ai/",
+          "docs": "https://opencode.ai/docs/skills/",
+          "install": "https://opencode.ai/docs/",
+          "notes": "Native skills; ~/.config/opencode/skills, ~/.agents/skills, and configurable skills paths."
+        },
+        {
+          "name": "Mistral Vibe",
+          "agent_id": "mistral-vibe",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://mistral.ai/",
+          "docs": "https://docs.mistral.ai/",
+          "install": "https://github.com/mistralai/mistral-vibe",
+          "notes": "Supported by the Vercel Skills CLI; verify features in the current version."
+        },
+        {
+          "name": "Kimi Code CLI",
+          "agent_id": "kimi-code-cli",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://www.kimi.com/",
+          "docs": "https://moonshotai.github.io/kimi-cli/",
+          "install": "https://moonshotai.github.io/kimi-cli/",
+          "notes": "Supported by the Vercel Skills CLI; confirm the active CLI and model access separately."
+        },
+        {
+          "name": "Kiro CLI",
+          "agent_id": "kiro-cli",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://kiro.dev/",
+          "docs": "https://kiro.dev/docs/cli/",
+          "install": "https://kiro.dev/docs/cli/",
+          "notes": "Native skill resources; custom agents can declare skill:// resources."
+        },
+        {
+          "name": "Goose CLI",
+          "agent_id": "goose",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://block.github.io/goose/",
+          "docs": "https://block.github.io/goose/docs/",
+          "install": "https://block.github.io/goose/docs/getting-started/installation/",
+          "notes": "Open-source agent with filesystem skills and extension ecosystem."
+        },
+        {
+          "name": "Amp CLI",
+          "agent_id": "amp",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://ampcode.com/",
+          "docs": "https://ampcode.com/manual#skills",
+          "install": "https://ampcode.com/",
+          "notes": "Skills CLI supports Amp; uses the shared .agents/skills convention."
+        },
+        {
+          "name": "Aider",
+          "agent_id": null,
+          "kind": "coding-assistant",
+          "integration": "rules-or-context",
+          "website": "https://aider.chat/",
+          "docs": "https://aider.chat/docs/",
+          "install": "https://aider.chat/docs/install.html",
+          "notes": "Aider uses repo maps, conventions and read-only/context files; not a direct Agent Skills target in the current Vercel installer table. AiderDesk is supported separately."
+        },
+        {
+          "name": "AiderDesk",
+          "agent_id": "aider-desk",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://aiderdesk.com/",
+          "docs": "https://aiderdesk.com/",
+          "install": "https://aiderdesk.com/",
+          "notes": "Listed as a supported target by the Vercel Skills CLI."
+        },
+        {
+          "name": "OpenHands CLI / SDK",
+          "agent_id": "openhands",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://openhands.dev/",
+          "docs": "https://docs.openhands.dev/",
+          "install": "https://docs.openhands.dev/",
+          "notes": "Agent Skills supported; tool/runtime configuration remains separate."
+        },
+        {
+          "name": "OpenClaw",
+          "agent_id": "openclaw",
+          "kind": "agent-platform",
+          "integration": "skills-cli",
+          "website": "https://openclaw.ai/",
+          "docs": "https://docs.openclaw.ai/",
+          "install": "https://docs.openclaw.ai/",
+          "notes": "Agent skills plus plugins/channels; review third-party skills carefully."
+        },
+        {
+          "name": "Hermes Agent",
+          "agent_id": "hermes-agent",
+          "kind": "agent-platform",
+          "integration": "skills-cli",
+          "website": "https://github.com/NousResearch/hermes-agent",
+          "docs": "https://github.com/NousResearch/hermes-agent",
+          "install": "https://github.com/NousResearch/hermes-agent",
+          "notes": "Listed as a supported Skills CLI target. Check its own skill/tool permission model."
+        },
+        {
+          "name": "Warp Agent",
+          "agent_id": "warp",
+          "kind": "terminal-agent",
+          "integration": "skills-cli",
+          "website": "https://www.warp.dev/",
+          "docs": "https://docs.warp.dev/",
+          "install": "https://www.warp.dev/",
+          "notes": "Warp terminal and agent workflows; Vercel Skills CLI lists Warp."
+        },
+        {
+          "name": "Devin for Terminal",
+          "agent_id": "devin",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://devin.ai/",
+          "docs": "https://docs.devin.ai/",
+          "install": "https://devin.ai/",
+          "notes": "Skills CLI target; account/product availability may vary."
+        },
+        {
+          "name": "MiniMax Code",
+          "agent_id": "minimax-code",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://www.minimax.io/",
+          "docs": "https://platform.minimax.io/document/",
+          "install": "https://platform.minimax.io/",
+          "notes": "Skills CLI target; confirm current CLI distribution and compatibility."
+        },
+        {
+          "name": "iFlow CLI",
+          "agent_id": "iflow-cli",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://platform.iflow.cn/",
+          "docs": "https://platform.iflow.cn/",
+          "install": "https://platform.iflow.cn/",
+          "notes": "Listed by the Vercel Skills CLI as a target."
+        },
+        {
+          "name": "Crush",
+          "agent_id": "crush",
+          "kind": "terminal-agent",
+          "integration": "skills-cli",
+          "website": "https://github.com/charmbracelet/crush",
+          "docs": "https://github.com/charmbracelet/crush",
+          "install": "https://github.com/charmbracelet/crush",
+          "notes": "Terminal AI coding agent; Skills CLI target."
+        },
+        {
+          "name": "Pi",
+          "agent_id": "pi",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://github.com/badlogic/pi-mono",
+          "docs": "https://github.com/badlogic/pi-mono",
+          "install": "https://github.com/badlogic/pi-mono",
+          "notes": "Extensible terminal coding agent; Skills CLI target."
+        },
+        {
+          "name": "Sarvam Code",
+          "agent_id": "sarvam-code",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://www.sarvam.ai/",
+          "docs": "https://www.sarvam.ai/",
+          "install": "https://www.sarvam.ai/",
+          "notes": "Listed by the Vercel Skills CLI as a target."
+        },
+        {
+          "name": "Trae",
+          "agent_id": "trae",
+          "kind": "ai-ide",
+          "integration": "skills-cli",
+          "website": "https://www.trae.ai/",
+          "docs": "https://docs.trae.ai/",
+          "install": "https://www.trae.ai/",
+          "notes": "AI IDE; Skills CLI target. Check feature availability in your region/build."
+        },
+        {
+          "name": "Qoder",
+          "agent_id": "qoder",
+          "kind": "ai-ide",
+          "integration": "skills-cli",
+          "website": "https://qoder.com/",
+          "docs": "https://docs.qoder.com/",
+          "install": "https://qoder.com/",
+          "notes": "AI coding IDE; Skills CLI target."
+        },
+        {
+          "name": "Junie",
+          "agent_id": "junie",
+          "kind": "ide-agent",
+          "integration": "skills-cli",
+          "website": "https://www.jetbrains.com/junie/",
+          "docs": "https://www.jetbrains.com/junie/",
+          "install": "https://www.jetbrains.com/junie/",
+          "notes": "JetBrains coding agent; Skills CLI target."
+        }
+      ]
+    },
+    {
+      "id": "desktop_and_ide",
+      "label": "Desktop AI apps and IDE integrations",
+      "apps": [
+        {
+          "name": "Claude Desktop / Claude App",
+          "agent_id": null,
+          "kind": "desktop-ai-app",
+          "integration": "manual-skill-zip",
+          "website": "https://claude.ai/download",
+          "docs": "https://support.claude.com/en/articles/12512180-use-skills-in-claude",
+          "install": "https://claude.ai/download",
+          "notes": "Skills are added from Customize > Skills. SkillsHub can export one ZIP per skill; cloud upload is a manual/account action. Claude Code is a separate filesystem-based integration."
+        },
+        {
+          "name": "ChatGPT Desktop",
+          "agent_id": null,
+          "kind": "desktop-ai-app",
+          "integration": "skill-ui-or-plugin",
+          "website": "https://chatgpt.com/download/",
+          "docs": "https://learn.chatgpt.com/docs/build-skills",
+          "install": "https://chatgpt.com/download/",
+          "notes": "ChatGPT desktop app combines Chat, Work and Codex; ChatGPT Skills UI is currently documented for eligible Business, Enterprise, Healthcare and Edu users subject to workspace settings. No universal filesystem folder sync."
+        },
+        {
+          "name": "Codex Desktop / IDE extension",
+          "agent_id": "codex",
+          "kind": "desktop-coding-agent",
+          "integration": "skills-cli",
+          "website": "https://openai.com/codex/",
+          "docs": "https://developers.openai.com/codex/skills/",
+          "install": "https://developers.openai.com/codex/",
+          "notes": "Codex shares the Agent Skills ecosystem; CLI/IDE use local filesystem skill folders."
+        },
+        {
+          "name": "Cursor",
+          "agent_id": "cursor",
+          "kind": "ai-ide",
+          "integration": "skills-cli",
+          "website": "https://cursor.com/",
+          "docs": "https://cursor.com/docs/skills",
+          "install": "https://cursor.com/downloads",
+          "notes": "Personal skills at ~/.cursor/skills; project skills; Cloud Agent Sync Skills setting."
+        },
+        {
+          "name": "Windsurf",
+          "agent_id": "windsurf",
+          "kind": "ai-ide",
+          "integration": "skills-cli",
+          "website": "https://windsurf.com/",
+          "docs": "https://docs.windsurf.com/",
+          "install": "https://windsurf.com/download",
+          "notes": "Skills CLI target. Check current native skill discovery paths and version behavior."
+        },
+        {
+          "name": "Google Antigravity",
+          "agent_id": "antigravity",
+          "kind": "ai-ide",
+          "integration": "skills-cli",
+          "website": "https://antigravity.google/",
+          "docs": "https://antigravity.google/docs",
+          "install": "https://antigravity.google/",
+          "notes": "Agent Skills support through shared agent directories and the Skills CLI."
+        },
+        {
+          "name": "Visual Studio Code + GitHub Copilot",
+          "agent_id": "github-copilot",
+          "kind": "ide-extension",
+          "integration": "skills-cli",
+          "website": "https://code.visualstudio.com/",
+          "docs": "https://docs.github.com/en/copilot",
+          "install": "https://code.visualstudio.com/Download",
+          "notes": "Copilot agent skills support; VS Code also hosts Cline, Roo, Kilo, Continue and other extensions."
+        },
+        {
+          "name": "Cline (VS Code extension)",
+          "agent_id": "cline",
+          "kind": "ide-extension",
+          "integration": "skills-cli",
+          "website": "https://cline.bot/",
+          "docs": "https://docs.cline.bot/",
+          "install": "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev",
+          "notes": "Skills CLI target; project/global shared skills directories."
+        },
+        {
+          "name": "Roo Code (VS Code extension)",
+          "agent_id": "roo",
+          "kind": "ide-extension",
+          "integration": "skills-cli",
+          "website": "https://roocode.com/",
+          "docs": "https://docs.roocode.com/features/skills/",
+          "install": "https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline",
+          "notes": "Native Agent Skills format; ~/.roo/skills and ~/.agents/skills compatibility."
+        },
+        {
+          "name": "Kilo Code (IDE / CLI)",
+          "agent_id": "kilo",
+          "kind": "ide-and-cli-agent",
+          "integration": "skills-cli",
+          "website": "https://kilo.ai/",
+          "docs": "https://kilo.ai/docs/customize/skills",
+          "install": "https://kilo.ai/",
+          "notes": "Native Agent Skills; ~/.kilo/skills and ~/.agents/skills compatibility."
+        },
+        {
+          "name": "Continue",
+          "agent_id": "continue",
+          "kind": "ide-extension",
+          "integration": "skills-cli",
+          "website": "https://continue.dev/",
+          "docs": "https://docs.continue.dev/",
+          "install": "https://marketplace.visualstudio.com/items?itemName=Continue.continue",
+          "notes": "Skills CLI target. Continue also has its own rules/configuration and MCP features."
+        },
+        {
+          "name": "Zed",
+          "agent_id": "zed",
+          "kind": "ide",
+          "integration": "skills-cli",
+          "website": "https://zed.dev/",
+          "docs": "https://zed.dev/docs/",
+          "install": "https://zed.dev/download",
+          "notes": "Skills CLI target using shared agent skill locations."
+        },
+        {
+          "name": "Kiro IDE",
+          "agent_id": null,
+          "kind": "ai-ide",
+          "integration": "skills-cli",
+          "website": "https://kiro.dev/",
+          "docs": "https://kiro.dev/docs/",
+          "install": "https://kiro.dev/downloads/",
+          "notes": "Kiro IDE and Kiro CLI are separate entries; CLI is explicitly a Skills CLI target."
+        },
+        {
+          "name": "Replit Agent",
+          "agent_id": "replit",
+          "kind": "cloud-coding-agent",
+          "integration": "skills-cli",
+          "website": "https://replit.com/",
+          "docs": "https://docs.replit.com/",
+          "install": "https://replit.com/",
+          "notes": "Skills CLI target; cloud workspace and account-level controls apply."
+        },
+        {
+          "name": "Factory Droid",
+          "agent_id": "droid",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://factory.ai/",
+          "docs": "https://docs.factory.ai/",
+          "install": "https://factory.ai/",
+          "notes": "Skills CLI target. Product access may be plan-dependent."
+        },
+        {
+          "name": "Augment Code",
+          "agent_id": "augment",
+          "kind": "ide-agent",
+          "integration": "skills-cli",
+          "website": "https://www.augmentcode.com/",
+          "docs": "https://docs.augmentcode.com/",
+          "install": "https://www.augmentcode.com/",
+          "notes": "Skills CLI target."
+        },
+        {
+          "name": "Tabnine CLI",
+          "agent_id": "tabnine-cli",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://www.tabnine.com/",
+          "docs": "https://docs.tabnine.com/",
+          "install": "https://www.tabnine.com/",
+          "notes": "Skills CLI target."
+        },
+        {
+          "name": "CodeBuddy",
+          "agent_id": "codebuddy",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://www.codebuddy.ai/",
+          "docs": "https://www.codebuddy.ai/",
+          "install": "https://www.codebuddy.ai/",
+          "notes": "Skills CLI target."
+        },
+        {
+          "name": "Visual Studio Code",
+          "agent_id": null,
+          "kind": "code-editor",
+          "integration": "hosts-agent-extensions",
+          "website": "https://code.visualstudio.com/",
+          "docs": "https://code.visualstudio.com/docs",
+          "install": "https://code.visualstudio.com/Download",
+          "notes": "Editor host for GitHub Copilot, Cline, Roo, Kilo, Continue and many other extensions; the extension determines skill support."
+        },
+        {
+          "name": "JetBrains IDEs",
+          "agent_id": null,
+          "kind": "code-editor",
+          "integration": "agent-plugin",
+          "website": "https://www.jetbrains.com/ides/",
+          "docs": "https://www.jetbrains.com/help/idea/ai-assistant.html",
+          "install": "https://www.jetbrains.com/ides/",
+          "notes": "AI Assistant and Junie plugins; skill support depends on the active agent and plugin."
+        },
+        {
+          "name": "Zencoder",
+          "agent_id": "zencoder",
+          "kind": "ide-agent",
+          "integration": "skills-cli",
+          "website": "https://zencoder.ai/",
+          "docs": "https://docs.zencoder.ai/",
+          "install": "https://zencoder.ai/",
+          "notes": "Skills CLI target."
+        },
+        {
+          "name": "IBM Bob",
+          "agent_id": "bob",
+          "kind": "ide-agent",
+          "integration": "skills-cli",
+          "website": "https://www.ibm.com/think/topics/ai-code-generation",
+          "docs": "https://www.ibm.com/",
+          "install": "https://www.ibm.com/",
+          "notes": "Listed by the Skills CLI as a target; verify current distribution and setup."
+        },
+        {
+          "name": "CodeArts Agent",
+          "agent_id": "codearts-agent",
+          "kind": "coding-agent",
+          "integration": "skills-cli",
+          "website": "https://www.huaweicloud.com/intl/en-us/product/codearts.html",
+          "docs": "https://support.huaweicloud.com/intl/en-us/codearts/",
+          "install": "https://www.huaweicloud.com/intl/en-us/product/codearts.html",
+          "notes": "Skills CLI target."
+        }
+      ]
+    },
+    {
+      "id": "local_model_runtimes",
+      "label": "Local / self-hosted model runtimes (not coding agents by themselves)",
+      "apps": [
+        {
+          "name": "Ollama",
+          "agent_id": null,
+          "kind": "model-runtime",
+          "integration": "provider-backend",
+          "website": "https://ollama.com/",
+          "docs": "https://docs.ollama.com/",
+          "install": "https://ollama.com/download",
+          "notes": "Runs local models. Connect it to an agent such as OpenCode, Qwen Code, Continue, Goose or Aider; Ollama does not itself consume Agent Skills."
+        },
+        {
+          "name": "LM Studio",
+          "agent_id": null,
+          "kind": "model-runtime",
+          "integration": "provider-backend",
+          "website": "https://lmstudio.ai/",
+          "docs": "https://lmstudio.ai/docs",
+          "install": "https://lmstudio.ai/",
+          "notes": "Local model server/provider. Pair with a coding agent that supports its API; no independent skill loader."
+        },
+        {
+          "name": "llama.cpp",
+          "agent_id": null,
+          "kind": "model-runtime",
+          "integration": "provider-backend",
+          "website": "https://github.com/ggml-org/llama.cpp",
+          "docs": "https://github.com/ggml-org/llama.cpp/tree/master/examples/server",
+          "install": "https://github.com/ggml-org/llama.cpp",
+          "notes": "Inference runtime/server, not a skill-consuming agent."
+        },
+        {
+          "name": "vLLM",
+          "agent_id": null,
+          "kind": "model-runtime",
+          "integration": "provider-backend",
+          "website": "https://vllm.ai/",
+          "docs": "https://docs.vllm.ai/",
+          "install": "https://docs.vllm.ai/",
+          "notes": "Self-hosted inference server; connect a separate coding agent."
+        },
+        {
+          "name": "Docker Model Runner",
+          "agent_id": null,
+          "kind": "model-runtime",
+          "integration": "provider-backend",
+          "website": "https://docs.docker.com/ai/model-runner/",
+          "docs": "https://docs.docker.com/ai/model-runner/",
+          "install": "https://docs.docker.com/ai/model-runner/",
+          "notes": "Local model serving infrastructure, not a skill manager."
+        },
+        {
+          "name": "Jan",
+          "agent_id": null,
+          "kind": "local-ai-desktop",
+          "integration": "provider-backend",
+          "website": "https://jan.ai/",
+          "docs": "https://jan.ai/docs/",
+          "install": "https://jan.ai/",
+          "notes": "Desktop AI app/local model runtime; connect its local API to an agent. It does not automatically load Agent Skills."
+        },
+        {
+          "name": "Open WebUI",
+          "agent_id": null,
+          "kind": "self-hosted-ai-web-ui",
+          "integration": "provider-backend",
+          "website": "https://openwebui.com/",
+          "docs": "https://docs.openwebui.com/",
+          "install": "https://docs.openwebui.com/",
+          "notes": "Self-hosted chat UI for model providers; skills are not directly loaded as coding-agent skills."
+        },
+        {
+          "name": "AnythingLLM",
+          "agent_id": null,
+          "kind": "desktop-ai-app",
+          "integration": "provider-backend",
+          "website": "https://anythingllm.com/",
+          "docs": "https://docs.anythingllm.com/",
+          "install": "https://anythingllm.com/",
+          "notes": "Desktop/self-hosted AI workspace and RAG app; separate from Agent Skills."
+        },
+        {
+          "name": "GPT4All",
+          "agent_id": null,
+          "kind": "local-ai-desktop",
+          "integration": "provider-backend",
+          "website": "https://www.nomic.ai/gpt4all",
+          "docs": "https://docs.gpt4all.io/",
+          "install": "https://www.nomic.ai/gpt4all",
+          "notes": "Local model desktop app; not an Agent Skills host by itself."
+        }
+      ]
+    },
+    {
+      "id": "ai_workflow_platforms",
+      "label": "AI workflow builders, agents and automation platforms",
+      "apps": [
+        {
+          "name": "n8n",
+          "agent_id": null,
+          "kind": "workflow-automation",
+          "integration": "workflow-connectors",
+          "website": "https://n8n.io/",
+          "docs": "https://docs.n8n.io/",
+          "install": "https://docs.n8n.io/hosting/",
+          "notes": "Workflow automation platform; use nodes, AI Agent tools and MCP integrations. Does not automatically scan SkillsHub SKILL.md folders."
+        },
+        {
+          "name": "Dify",
+          "agent_id": null,
+          "kind": "agent-platform",
+          "integration": "workflow-connectors",
+          "website": "https://dify.ai/",
+          "docs": "https://docs.dify.ai/",
+          "install": "https://docs.dify.ai/",
+          "notes": "LLM app and agent workflow platform; use its tools/plugins and API integrations, separate from coding-agent skills."
+        },
+        {
+          "name": "Flowise",
+          "agent_id": null,
+          "kind": "agent-platform",
+          "integration": "workflow-connectors",
+          "website": "https://flowiseai.com/",
+          "docs": "https://docs.flowiseai.com/",
+          "install": "https://docs.flowiseai.com/",
+          "notes": "Visual LLM flow builder; separate tool/flow registry, not a native SKILL.md host."
+        },
+        {
+          "name": "Langflow",
+          "agent_id": null,
+          "kind": "agent-platform",
+          "integration": "workflow-connectors",
+          "website": "https://www.langflow.org/",
+          "docs": "https://docs.langflow.org/",
+          "install": "https://docs.langflow.org/",
+          "notes": "Visual AI workflow builder; connect tool APIs and MCP where supported."
+        },
+        {
+          "name": "ComfyUI",
+          "agent_id": null,
+          "kind": "ai-workflow-platform",
+          "integration": "workflow-connectors",
+          "website": "https://www.comfy.org/",
+          "docs": "https://docs.comfy.org/",
+          "install": "https://www.comfy.org/",
+          "notes": "Node-based generative media workflow system; not a coding-agent skill host."
+        }
+      ]
+    },
+    {
+      "id": "additional_terminal_and_cloud_agents",
+      "label": "Additional terminal agents and cloud coding agents",
+      "apps": [
+        {
+          "name": "GitHub Copilot CLI",
+          "agent_id": "github-copilot",
+          "kind": "terminal-coding-agent",
+          "integration": "skills-cli",
+          "website": "https://github.com/features/copilot/cli",
+          "docs": "https://docs.github.com/en/copilot/concepts/agents/about-agent-skills",
+          "install": "https://github.com/features/copilot/cli",
+          "notes": "Terminal coding agent. Skill/customization support and path details depend on harness."
+        },
+        {
+          "name": "Amazon Q Developer CLI",
+          "agent_id": null,
+          "kind": "terminal-coding-agent",
+          "integration": "rules-and-tools",
+          "website": "https://aws.amazon.com/q/developer/",
+          "docs": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/command-line.html",
+          "install": "https://aws.amazon.com/q/developer/",
+          "notes": "Terminal agent with project context and tool integrations; do not assume native Agent Skills support."
+        },
+        {
+          "name": "Open Interpreter",
+          "agent_id": null,
+          "kind": "terminal-agent",
+          "integration": "agent-runtime",
+          "website": "https://github.com/OpenInterpreter/open-interpreter",
+          "docs": "https://docs.openinterpreter.com/",
+          "install": "https://github.com/OpenInterpreter/open-interpreter",
+          "notes": "Local computer-control and code execution agent. Review execution permissions; not a universal SKILL.md host."
+        },
+        {
+          "name": "Plandex",
+          "agent_id": null,
+          "kind": "terminal-coding-agent",
+          "integration": "context-and-plans",
+          "website": "https://plandex.ai/",
+          "docs": "https://docs.plandex.ai/",
+          "install": "https://plandex.ai/",
+          "notes": "Terminal coding agent focused on large tasks and planning; check current skill support."
+        },
+        {
+          "name": "Mentat",
+          "agent_id": null,
+          "kind": "terminal-coding-agent",
+          "integration": "repo-context",
+          "website": "https://github.com/AbanteAI/mentat",
+          "docs": "https://github.com/AbanteAI/mentat",
+          "install": "https://github.com/AbanteAI/mentat",
+          "notes": "Open-source terminal coding agent; integration via project context rather than assumed native skills."
+        },
+        {
+          "name": "Sourcegraph Cody",
+          "agent_id": null,
+          "kind": "coding-agent",
+          "integration": "ide-extension",
+          "website": "https://sourcegraph.com/cody",
+          "docs": "https://sourcegraph.com/docs/cody",
+          "install": "https://sourcegraph.com/cody",
+          "notes": "IDE assistant and code search. Skill support depends on current host and extension integration."
+        },
+        {
+          "name": "Google Jules",
+          "agent_id": null,
+          "kind": "cloud-coding-agent",
+          "integration": "cloud-agent",
+          "website": "https://jules.google/",
+          "docs": "https://jules.google/docs",
+          "install": "https://jules.google/",
+          "notes": "Cloud coding agent. Local shared folders are not automatically available to remote sessions."
+        },
+        {
+          "name": "Claude Code on the web",
+          "agent_id": null,
+          "kind": "cloud-coding-agent",
+          "integration": "cloud-agent",
+          "website": "https://claude.ai/code",
+          "docs": "https://code.claude.com/docs/en/overview",
+          "install": "https://claude.ai/code",
+          "notes": "Cloud-hosted Claude Code sessions; local SkillsHub folder needs repository or platform-specific sync."
+        },
+        {
+          "name": "Codex Cloud",
+          "agent_id": null,
+          "kind": "cloud-coding-agent",
+          "integration": "cloud-agent",
+          "website": "https://openai.com/codex/",
+          "docs": "https://learn.chatgpt.com/docs/customization/overview",
+          "install": "https://openai.com/codex/",
+          "notes": "Cloud coding agent; repository and account-level skills distribution differ from local CLI paths."
+        },
+        {
+          "name": "Devin",
+          "agent_id": null,
+          "kind": "cloud-coding-agent",
+          "integration": "cloud-agent",
+          "website": "https://devin.ai/",
+          "docs": "https://docs.devin.ai/",
+          "install": "https://devin.ai/",
+          "notes": "Hosted autonomous software engineering agent; verify its current knowledge and tool customization options."
+        },
+        {
+          "name": "OpenHands Cloud",
+          "agent_id": null,
+          "kind": "cloud-coding-agent",
+          "integration": "cloud-agent",
+          "website": "https://app.all-hands.dev/",
+          "docs": "https://docs.all-hands.dev/",
+          "install": "https://app.all-hands.dev/",
+          "notes": "Hosted agent service; local SkillsHub requires explicit repository or workspace transfer."
+        }
+      ]
+    },
+    {
+      "id": "additional_editors_and_plugins",
+      "label": "Additional IDEs and editor integrations",
+      "apps": [
+        {
+          "name": "Eclipse IDE",
+          "agent_id": null,
+          "kind": "code-editor",
+          "integration": "hosts-agent-plugins",
+          "website": "https://eclipseide.org/",
+          "docs": "https://eclipse.org/ide/",
+          "install": "https://eclipseide.org/",
+          "notes": "IDE host; agent skill capability is determined by installed plugin."
+        },
+        {
+          "name": "Visual Studio",
+          "agent_id": null,
+          "kind": "code-editor",
+          "integration": "hosts-agent-plugins",
+          "website": "https://visualstudio.microsoft.com/",
+          "docs": "https://learn.microsoft.com/en-us/visualstudio/",
+          "install": "https://visualstudio.microsoft.com/",
+          "notes": "IDE host for AI coding extensions and Copilot customization."
+        },
+        {
+          "name": "Neovim + CodeCompanion",
+          "agent_id": null,
+          "kind": "editor-agent-extension",
+          "integration": "editor-plugin",
+          "website": "https://github.com/olimorris/codecompanion.nvim",
+          "docs": "https://codecompanion.olimorris.dev/",
+          "install": "https://github.com/olimorris/codecompanion.nvim",
+          "notes": "Neovim AI assistant plugin; use instruction/context or MCP adapters, not assumed native SKILL.md loader."
+        },
+        {
+          "name": "Neovim + Avante",
+          "agent_id": null,
+          "kind": "editor-agent-extension",
+          "integration": "editor-plugin",
+          "website": "https://github.com/yetone/avante.nvim",
+          "docs": "https://github.com/yetone/avante.nvim",
+          "install": "https://github.com/yetone/avante.nvim",
+          "notes": "Neovim coding assistant plugin; integration depends on plugin configuration."
+        },
+        {
+          "name": "Emacs + gptel",
+          "agent_id": null,
+          "kind": "editor-agent-extension",
+          "integration": "editor-plugin",
+          "website": "https://github.com/karthink/gptel",
+          "docs": "https://github.com/karthink/gptel",
+          "install": "https://github.com/karthink/gptel",
+          "notes": "Emacs LLM client; skills require prompt/context adaptation."
+        },
+        {
+          "name": "Void",
+          "agent_id": null,
+          "kind": "ai-code-editor",
+          "integration": "editor-native",
+          "website": "https://voideditor.com/",
+          "docs": "https://github.com/voideditor/void",
+          "install": "https://voideditor.com/",
+          "notes": "Open-source AI code editor. Check current maintenance and supported integrations before adopting."
+        },
+        {
+          "name": "PearAI",
+          "agent_id": null,
+          "kind": "ai-code-editor",
+          "integration": "editor-native",
+          "website": "https://trypear.ai/",
+          "docs": "https://docs.trypear.ai/",
+          "install": "https://trypear.ai/",
+          "notes": "AI code editor; verify current project status and skill interoperability."
+        },
+        {
+          "name": "Tabby",
+          "agent_id": null,
+          "kind": "self-hosted-coding-assistant",
+          "integration": "provider-backend",
+          "website": "https://tabby.tabbyml.com/",
+          "docs": "https://tabby.tabbyml.com/docs/",
+          "install": "https://tabby.tabbyml.com/",
+          "notes": "Self-hosted coding assistant; pair with a skills-capable host for shared skill instructions."
+        },
+        {
+          "name": "Zed Agent Panel",
+          "agent_id": null,
+          "kind": "code-editor",
+          "integration": "native-agent-features",
+          "website": "https://zed.dev/",
+          "docs": "https://zed.dev/docs/ai/agent-panel",
+          "install": "https://zed.dev/",
+          "notes": "Editor with built-in agent features; validate skill support and native location for current version."
+        }
+      ]
+    },
+    {
+      "id": "agent_frameworks_and_memory",
+      "label": "Agent frameworks, orchestration and memory systems",
+      "apps": [
+        {
+          "name": "OpenAI Agents SDK",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://openai.github.io/openai-agents-python/",
+          "docs": "https://openai.github.io/openai-agents-python/",
+          "install": "https://openai.github.io/openai-agents-python/",
+          "notes": "Python framework for multi-agent orchestration and tools."
+        },
+        {
+          "name": "Google Agent Development Kit (ADK)",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://google.github.io/adk-docs/",
+          "docs": "https://google.github.io/adk-docs/",
+          "install": "https://google.github.io/adk-docs/",
+          "notes": "Framework for building agents and tool integrations."
+        },
+        {
+          "name": "AWS Strands Agents",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://strandsagents.com/",
+          "docs": "https://strandsagents.com/latest/documentation/",
+          "install": "https://strandsagents.com/",
+          "notes": "Open-source SDK for model-driven agents and tools."
+        },
+        {
+          "name": "LangChain",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://www.langchain.com/",
+          "docs": "https://python.langchain.com/docs/introduction/",
+          "install": "https://www.langchain.com/",
+          "notes": "Agent and LLM application framework; tools and integrations are separate from SKILL.md."
+        },
+        {
+          "name": "LangGraph",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://www.langchain.com/langgraph",
+          "docs": "https://docs.langchain.com/oss/python/langgraph/overview",
+          "install": "https://www.langchain.com/langgraph",
+          "notes": "Stateful graph-based agent orchestration."
+        },
+        {
+          "name": "CrewAI",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://www.crewai.com/",
+          "docs": "https://docs.crewai.com/",
+          "install": "https://www.crewai.com/",
+          "notes": "Role-based multi-agent orchestration and tool ecosystem."
+        },
+        {
+          "name": "Microsoft Agent Framework",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://github.com/microsoft/agent-framework",
+          "docs": "https://learn.microsoft.com/en-us/agent-framework/",
+          "install": "https://github.com/microsoft/agent-framework",
+          "notes": "Microsoft agent development framework and skills concepts."
+        },
+        {
+          "name": "Agno",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://www.agno.com/",
+          "docs": "https://docs.agno.com/",
+          "install": "https://www.agno.com/",
+          "notes": "Agent framework and runtime."
+        },
+        {
+          "name": "PydanticAI",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://ai.pydantic.dev/",
+          "docs": "https://ai.pydantic.dev/",
+          "install": "https://ai.pydantic.dev/",
+          "notes": "Python agent framework with typed tools and dependencies."
+        },
+        {
+          "name": "Hugging Face smolagents",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://github.com/huggingface/smolagents",
+          "docs": "https://huggingface.co/docs/smolagents/",
+          "install": "https://github.com/huggingface/smolagents",
+          "notes": "Lightweight agent framework."
+        },
+        {
+          "name": "LlamaIndex",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://www.llamaindex.ai/",
+          "docs": "https://docs.llamaindex.ai/",
+          "install": "https://www.llamaindex.ai/",
+          "notes": "Data and agent framework for retrieval and workflows."
+        },
+        {
+          "name": "Mastra",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://mastra.ai/",
+          "docs": "https://mastra.ai/docs",
+          "install": "https://mastra.ai/",
+          "notes": "TypeScript agent framework and workflows."
+        },
+        {
+          "name": "Vercel AI SDK",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://ai-sdk.dev/",
+          "docs": "https://ai-sdk.dev/docs/introduction",
+          "install": "https://ai-sdk.dev/",
+          "notes": "TypeScript SDK for AI-enabled apps and agents."
+        },
+        {
+          "name": "Semantic Kernel",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://github.com/microsoft/semantic-kernel",
+          "docs": "https://learn.microsoft.com/en-us/semantic-kernel/",
+          "install": "https://github.com/microsoft/semantic-kernel",
+          "notes": "Microsoft SDK for agent and AI integrations."
+        },
+        {
+          "name": "Haystack",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://haystack.deepset.ai/",
+          "docs": "https://docs.haystack.deepset.ai/",
+          "install": "https://haystack.deepset.ai/",
+          "notes": "RAG and agent pipelines."
+        },
+        {
+          "name": "DSPy",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://dspy.ai/",
+          "docs": "https://dspy.ai/",
+          "install": "https://dspy.ai/",
+          "notes": "Programming and optimization framework for LM pipelines."
+        },
+        {
+          "name": "AutoGen",
+          "agent_id": null,
+          "kind": "agent-framework",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://github.com/microsoft/autogen",
+          "docs": "https://microsoft.github.io/autogen/",
+          "install": "https://github.com/microsoft/autogen",
+          "notes": "Multi-agent framework; maintenance status and successor guidance should be checked before starting new projects."
+        },
+        {
+          "name": "OpenClaw",
+          "agent_id": null,
+          "kind": "personal-agent",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://openclaw.ai/",
+          "docs": "https://docs.openclaw.ai/",
+          "install": "https://openclaw.ai/",
+          "notes": "Personal agent ecosystem with skills; assess extension privileges and source trust."
+        },
+        {
+          "name": "Letta",
+          "agent_id": null,
+          "kind": "agent-framework-and-memory",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://www.letta.com/",
+          "docs": "https://docs.letta.com/",
+          "install": "https://www.letta.com/",
+          "notes": "Agent runtime focused on persistent memory."
+        },
+        {
+          "name": "Mem0",
+          "agent_id": null,
+          "kind": "agent-memory",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://mem0.ai/",
+          "docs": "https://docs.mem0.ai/",
+          "install": "https://mem0.ai/",
+          "notes": "Memory layer for AI agents; not a skill registry."
+        },
+        {
+          "name": "Graphiti",
+          "agent_id": null,
+          "kind": "agent-memory",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://github.com/getzep/graphiti",
+          "docs": "https://github.com/getzep/graphiti",
+          "install": "https://github.com/getzep/graphiti",
+          "notes": "Temporal knowledge graph memory for agents."
+        },
+        {
+          "name": "Cognee",
+          "agent_id": null,
+          "kind": "agent-memory",
+          "integration": "framework-tools-and-adapters",
+          "website": "https://www.cognee.ai/",
+          "docs": "https://docs.cognee.ai/",
+          "install": "https://www.cognee.ai/",
+          "notes": "Knowledge and memory infrastructure for agents."
+        }
+      ]
+    },
+    {
+      "id": "agent_infrastructure_and_tooling",
+      "label": "MCP, integration, evaluation and observability infrastructure",
+      "apps": [
+        {
+          "name": "FastMCP",
+          "agent_id": null,
+          "kind": "mcp-framework",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://gofastmcp.com/",
+          "docs": "https://gofastmcp.com/",
+          "install": "https://gofastmcp.com/",
+          "notes": "Framework for creating MCP servers and clients."
+        },
+        {
+          "name": "MCP Inspector",
+          "agent_id": null,
+          "kind": "mcp-developer-tool",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://github.com/modelcontextprotocol/inspector",
+          "docs": "https://github.com/modelcontextprotocol/inspector",
+          "install": "https://github.com/modelcontextprotocol/inspector",
+          "notes": "Official MCP inspector for debugging and testing servers."
+        },
+        {
+          "name": "mcp-use",
+          "agent_id": null,
+          "kind": "mcp-client-framework",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://mcp-use.com/",
+          "docs": "https://mcp-use.com/",
+          "install": "https://mcp-use.com/",
+          "notes": "MCP client and agent tooling."
+        },
+        {
+          "name": "Composio",
+          "agent_id": null,
+          "kind": "agent-integration-platform",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://composio.dev/",
+          "docs": "https://docs.composio.dev/",
+          "install": "https://composio.dev/",
+          "notes": "Managed integrations for tools and services; scope and credentials must be limited."
+        },
+        {
+          "name": "Pipedream",
+          "agent_id": null,
+          "kind": "agent-integration-platform",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://pipedream.com/",
+          "docs": "https://pipedream.com/docs/",
+          "install": "https://pipedream.com/",
+          "notes": "API integrations and MCP for agents."
+        },
+        {
+          "name": "Zapier MCP",
+          "agent_id": null,
+          "kind": "agent-integration-platform",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://zapier.com/mcp",
+          "docs": "https://zapier.com/mcp",
+          "install": "https://zapier.com/mcp",
+          "notes": "MCP bridge to Zapier actions."
+        },
+        {
+          "name": "Activepieces",
+          "agent_id": null,
+          "kind": "workflow-automation",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://www.activepieces.com/",
+          "docs": "https://www.activepieces.com/docs",
+          "install": "https://www.activepieces.com/",
+          "notes": "Open-source workflow automation and integrations."
+        },
+        {
+          "name": "Pydantic Logfire",
+          "agent_id": null,
+          "kind": "agent-observability",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://logfire.pydantic.dev/",
+          "docs": "https://logfire.pydantic.dev/docs/",
+          "install": "https://logfire.pydantic.dev/",
+          "notes": "Observability for Python applications and agents."
+        },
+        {
+          "name": "Langfuse",
+          "agent_id": null,
+          "kind": "llm-observability",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://langfuse.com/",
+          "docs": "https://langfuse.com/docs",
+          "install": "https://langfuse.com/",
+          "notes": "Tracing, evaluation and monitoring for LLM applications."
+        },
+        {
+          "name": "Arize Phoenix",
+          "agent_id": null,
+          "kind": "llm-observability",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://phoenix.arize.com/",
+          "docs": "https://arize.com/docs/phoenix",
+          "install": "https://phoenix.arize.com/",
+          "notes": "Open-source tracing and evaluation for AI apps."
+        },
+        {
+          "name": "Promptfoo",
+          "agent_id": null,
+          "kind": "llm-evaluation",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://www.promptfoo.dev/",
+          "docs": "https://www.promptfoo.dev/docs/",
+          "install": "https://www.promptfoo.dev/",
+          "notes": "LLM evals, red-teaming and prompt testing."
+        },
+        {
+          "name": "Ragas",
+          "agent_id": null,
+          "kind": "rag-evaluation",
+          "integration": "tools-or-platform-not-skill-host",
+          "website": "https://docs.ragas.io/",
+          "docs": "https://docs.ragas.io/",
+          "install": "https://docs.ragas.io/",
+          "notes": "Evaluation framework for retrieval and agentic applications."
+        }
+      ]
+    },
+    {
+      "id": "terminal_apps_and_shells",
+      "label": "Terminal emulators and shell hosts (not agents)",
+      "apps": [
+        {
+          "name": "Windows Terminal",
+          "agent_id": null,
+          "kind": "terminal-emulator",
+          "integration": "terminal-host-only",
+          "website": "https://aka.ms/terminal",
+          "docs": "https://learn.microsoft.com/en-us/windows/terminal/",
+          "install": "https://aka.ms/terminal",
+          "notes": "Terminal host only; does not itself load skills."
+        },
+        {
+          "name": "WezTerm",
+          "agent_id": null,
+          "kind": "terminal-emulator",
+          "integration": "terminal-host-only",
+          "website": "https://wezfurlong.org/wezterm/",
+          "docs": "https://wezfurlong.org/wezterm/",
+          "install": "https://wezfurlong.org/wezterm/",
+          "notes": "Terminal emulator; host for CLI agents."
+        },
+        {
+          "name": "Ghostty",
+          "agent_id": null,
+          "kind": "terminal-emulator",
+          "integration": "terminal-host-only",
+          "website": "https://ghostty.org/",
+          "docs": "https://ghostty.org/docs",
+          "install": "https://ghostty.org/",
+          "notes": "Terminal emulator; host for CLI agents."
+        },
+        {
+          "name": "Tabby Terminal",
+          "agent_id": null,
+          "kind": "terminal-emulator",
+          "integration": "terminal-host-only",
+          "website": "https://tabby.sh/",
+          "docs": "https://tabby.sh/",
+          "install": "https://tabby.sh/",
+          "notes": "Terminal emulator; not the Tabby coding assistant."
+        },
+        {
+          "name": "Rio Terminal",
+          "agent_id": null,
+          "kind": "terminal-emulator",
+          "integration": "terminal-host-only",
+          "website": "https://rioterm.com/",
+          "docs": "https://rioterm.com/",
+          "install": "https://rioterm.com/",
+          "notes": "Terminal emulator; not an agent or skill host."
+        },
+        {
+          "name": "Hyper",
+          "agent_id": null,
+          "kind": "terminal-emulator",
+          "integration": "terminal-host-only",
+          "website": "https://hyper.is/",
+          "docs": "https://hyper.is/",
+          "install": "https://hyper.is/",
+          "notes": "Terminal emulator built on web technologies."
+        }
+      ]
+    },
+    {
+      "id": "additional_model_and_data_platforms",
+      "label": "Additional model providers, runtimes and model hubs",
+      "apps": [
+        {
+          "name": "Ollama",
+          "agent_id": null,
+          "kind": "model-runtime",
+          "integration": "provider-or-runtime",
+          "website": "https://ollama.com/",
+          "docs": "https://docs.ollama.com/",
+          "install": "https://ollama.com/",
+          "notes": "Local model runtime; connect to skills-capable agents."
+        },
+        {
+          "name": "MLX",
+          "agent_id": null,
+          "kind": "model-runtime",
+          "integration": "provider-or-runtime",
+          "website": "https://github.com/ml-explore/mlx",
+          "docs": "https://ml-explore.github.io/mlx/build/html/index.html",
+          "install": "https://github.com/ml-explore/mlx",
+          "notes": "Apple Silicon ML framework, not a skill host."
+        },
+        {
+          "name": "LocalAI",
+          "agent_id": null,
+          "kind": "model-runtime",
+          "integration": "provider-or-runtime",
+          "website": "https://localai.io/",
+          "docs": "https://localai.io/docs/",
+          "install": "https://localai.io/",
+          "notes": "Self-hosted OpenAI-compatible inference API."
+        },
+        {
+          "name": "SGLang",
+          "agent_id": null,
+          "kind": "model-runtime",
+          "integration": "provider-or-runtime",
+          "website": "https://github.com/sgl-project/sglang",
+          "docs": "https://docs.sglang.ai/",
+          "install": "https://github.com/sgl-project/sglang",
+          "notes": "High-performance LLM serving runtime."
+        },
+        {
+          "name": "OpenRouter",
+          "agent_id": null,
+          "kind": "model-provider-router",
+          "integration": "provider-or-runtime",
+          "website": "https://openrouter.ai/",
+          "docs": "https://openrouter.ai/docs",
+          "install": "https://openrouter.ai/",
+          "notes": "Hosted model/API router, not a local runtime or skill host."
+        },
+        {
+          "name": "Hugging Face Hub",
+          "agent_id": null,
+          "kind": "model-and-dataset-hub",
+          "integration": "provider-or-runtime",
+          "website": "https://huggingface.co/",
+          "docs": "https://huggingface.co/docs/hub",
+          "install": "https://huggingface.co/",
+          "notes": "Models, datasets and Spaces; review model and dataset terms."
+        }
+      ]
+    },
+    {
+      "id": "consumer_research_and_desktop_ai",
+      "label": "AI desktop assistants, research and knowledge applications",
+      "apps": [
+        {
+          "name": "Claude Desktop / Claude App",
+          "kind": "desktop-ai-assistant",
+          "integration": "account-directory-ui",
+          "website": "https://claude.ai/download",
+          "docs": "https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory",
+          "install": "https://claude.ai/download",
+          "notes": "Unified Skills, Connectors and Plugins directory; skills imported/managed in the account UI; no general local filesystem sync."
+        },
+        {
+          "name": "Claude Cowork",
+          "kind": "desktop-agent-workspace",
+          "integration": "claude-account-plugins-and-connector-ui",
+          "website": "https://claude.ai/download",
+          "docs": "https://support.claude.com/",
+          "install": "https://claude.ai/download",
+          "notes": "Claude desktop workspace/agent workflow; check plan and feature availability. Shares eligible account-level plugins and skills according to current docs."
+        },
+        {
+          "name": "ChatGPT Desktop / Work",
+          "kind": "desktop-ai-assistant",
+          "integration": "account-workspace-ui",
+          "website": "https://chatgpt.com/",
+          "docs": "https://help.openai.com/",
+          "install": "https://chatgpt.com/",
+          "notes": "Desktop assistant and work surface; do not confuse workspace capabilities with local filesystem skill discovery."
+        },
+        {
+          "name": "Google Gemini App",
+          "kind": "consumer-ai-assistant",
+          "integration": "account-app-ui",
+          "website": "https://gemini.google.com/",
+          "docs": "https://support.google.com/gemini/",
+          "install": "https://gemini.google.com/",
+          "notes": "Consumer assistant; skill integration is not equivalent to Gemini CLI Agent Skills."
+        },
+        {
+          "name": "Google NotebookLM",
+          "kind": "research-knowledge-app",
+          "integration": "source-notebook-workspace",
+          "website": "https://notebooklm.google/",
+          "docs": "https://support.google.com/notebooklm/",
+          "install": "https://notebooklm.google/",
+          "notes": "Source-grounded research notebooks; not a coding-agent skill host."
+        },
+        {
+          "name": "Perplexity",
+          "kind": "research-search-app",
+          "integration": "web-research-ui",
+          "website": "https://www.perplexity.ai/",
+          "docs": "https://www.perplexity.ai/help-center",
+          "install": "https://www.perplexity.ai/",
+          "notes": "Search/research assistant; use as research tool, not a local SKILL.md host."
+        },
+        {
+          "name": "Google AI Studio",
+          "kind": "model-prototyping-app",
+          "integration": "model-api-workbench",
+          "website": "https://aistudio.google.com/",
+          "docs": "https://ai.google.dev/gemini-api/docs/",
+          "install": "https://aistudio.google.com/",
+          "notes": "Model prototyping and API key management; not a local skills manager."
+        },
+        {
+          "name": "Hugging Face Hub",
+          "kind": "model-dataset-hub",
+          "integration": "hf-cli-and-agent-skills",
+          "website": "https://huggingface.co/",
+          "docs": "https://huggingface.co/docs/hub/agents-skills",
+          "install": "https://huggingface.co/",
+          "notes": "Hosts models, datasets, Spaces and first-party Agent Skills; use hf skills add."
+        }
+      ]
+    },
+    {
+      "id": "agentic_app_builders",
+      "label": "AI app builders and prompt-to-product development platforms",
+      "apps": [
+        {
+          "name": "Lovable",
+          "kind": "ai-app-builder",
+          "integration": "platform-project-context",
+          "website": "https://lovable.dev/",
+          "docs": "https://docs.lovable.dev/",
+          "install": "https://lovable.dev/",
+          "notes": "Prompt-to-app builder; integrate with GitHub and exported project-level agent instructions where available."
+        },
+        {
+          "name": "Bolt.new",
+          "kind": "ai-app-builder",
+          "integration": "platform-project-context",
+          "website": "https://bolt.new/",
+          "docs": "https://support.bolt.new/",
+          "install": "https://bolt.new/",
+          "notes": "Browser-based app builder; its own project context and integrations are not global local skills."
+        },
+        {
+          "name": "v0 by Vercel",
+          "kind": "ai-app-builder",
+          "integration": "platform-project-context",
+          "website": "https://v0.app/",
+          "docs": "https://v0.app/docs",
+          "install": "https://v0.app/",
+          "notes": "UI/app generation platform; generated repository can use Agent Skills via supported local agent."
+        },
+        {
+          "name": "Replit Agent",
+          "kind": "ai-app-builder",
+          "integration": "platform-project-context",
+          "website": "https://replit.com/",
+          "docs": "https://docs.replit.com/",
+          "install": "https://replit.com/",
+          "notes": "Cloud development environment and agent; project-local files and available connectors determine integration."
+        },
+        {
+          "name": "Firebase Studio",
+          "kind": "cloud-ai-ide",
+          "integration": "ide-agent-customizations",
+          "website": "https://firebase.studio/",
+          "docs": "https://firebase.google.com/docs/studio",
+          "install": "https://firebase.studio/",
+          "notes": "Cloud development workspace; skill support depends on its underlying agent/harness version."
+        },
+        {
+          "name": "Base44",
+          "kind": "ai-app-builder",
+          "integration": "platform-only",
+          "website": "https://base44.com/",
+          "docs": "https://base44.com/",
+          "install": "https://base44.com/",
+          "notes": "Cloud app builder; not a general-purpose local skills folder host."
+        },
+        {
+          "name": "Emergent",
+          "kind": "ai-app-builder",
+          "integration": "platform-only",
+          "website": "https://emergent.sh/",
+          "docs": "https://emergent.sh/",
+          "install": "https://emergent.sh/",
+          "notes": "Prompt-driven full-stack app builder; import/export and agent customization are product-specific."
+        },
+        {
+          "name": "Tempo",
+          "kind": "ai-app-builder",
+          "integration": "platform-project-context",
+          "website": "https://tempo.new/",
+          "docs": "https://tempo.new/",
+          "install": "https://tempo.new/",
+          "notes": "AI app development platform; use exported repository context for local agents."
+        },
+        {
+          "name": "Builder.io Visual Copilot",
+          "kind": "ai-ui-development",
+          "integration": "platform-plugin",
+          "website": "https://www.builder.io/",
+          "docs": "https://www.builder.io/c/docs",
+          "install": "https://www.builder.io/",
+          "notes": "AI-powered UI and content development tools; integrate via editor/SDK, not as a generic skills host."
+        }
+      ]
+    },
+    {
+      "id": "browser_and_computer_agents",
+      "label": "Browser automation and computer-use agent frameworks",
+      "apps": [
+        {
+          "name": "Browser Use",
+          "kind": "browser-agent-framework",
+          "integration": "python-sdk-and-agent-tools",
+          "website": "https://browser-use.com/",
+          "docs": "https://docs.browser-use.com/",
+          "install": "https://github.com/browser-use/browser-use",
+          "notes": "Browser automation framework; can be instructed by skills but does not itself provide universal SKILL.md discovery."
+        },
+        {
+          "name": "Stagehand",
+          "kind": "browser-agent-framework",
+          "integration": "typescript-sdk-and-mcp",
+          "website": "https://stagehand.dev/",
+          "docs": "https://docs.stagehand.dev/",
+          "install": "https://github.com/browserbase/stagehand",
+          "notes": "Browser automation framework with natural-language and Playwright controls."
+        },
+        {
+          "name": "Browserbase",
+          "kind": "browser-infrastructure",
+          "integration": "api-and-mcp",
+          "website": "https://www.browserbase.com/",
+          "docs": "https://docs.browserbase.com/",
+          "install": "https://www.browserbase.com/",
+          "notes": "Hosted browser infrastructure for agents; permissions, sessions and data access require review."
+        },
+        {
+          "name": "Playwright",
+          "kind": "browser-automation-framework",
+          "integration": "cli-mcp-and-sdk",
+          "website": "https://playwright.dev/",
+          "docs": "https://playwright.dev/docs/intro",
+          "install": "https://playwright.dev/",
+          "notes": "Browser automation library; skills can document testing patterns and use its installed tools."
+        },
+        {
+          "name": "Playwright MCP",
+          "kind": "mcp-server",
+          "integration": "mcp-config",
+          "website": "https://github.com/microsoft/playwright-mcp",
+          "docs": "https://github.com/microsoft/playwright-mcp",
+          "install": "https://github.com/microsoft/playwright-mcp",
+          "notes": "MCP server exposing browser automation; review browser permissions and execution context."
+        },
+        {
+          "name": "Browser MCP",
+          "kind": "mcp-server",
+          "integration": "mcp-config",
+          "website": "https://browsermcp.io/",
+          "docs": "https://docs.browsermcp.io/",
+          "install": "https://browsermcp.io/",
+          "notes": "Browser control integration; review local browser access and permissions."
+        },
+        {
+          "name": "BrowserGym",
+          "kind": "browser-agent-benchmark",
+          "integration": "python-sdk",
+          "website": "https://github.com/ServiceNow/BrowserGym",
+          "docs": "https://github.com/ServiceNow/BrowserGym",
+          "install": "https://github.com/ServiceNow/BrowserGym",
+          "notes": "Research benchmark and environment for browser agents, not a desktop skill manager."
+        }
+      ]
+    },
+    {
+      "id": "additional_agent_and_memory_tools",
+      "label": "Additional agent runtimes, memory systems and agent development tools",
+      "apps": [
+        {
+          "name": "Pydantic AI",
+          "kind": "agent-framework",
+          "integration": "python-sdk",
+          "website": "https://ai.pydantic.dev/",
+          "docs": "https://ai.pydantic.dev/",
+          "install": "https://ai.pydantic.dev/",
+          "notes": "Python framework for production AI agents and tool integrations."
+        },
+        {
+          "name": "AutoGen Studio",
+          "kind": "agent-development-ui",
+          "integration": "framework-workspace",
+          "website": "https://microsoft.github.io/autogen/",
+          "docs": "https://microsoft.github.io/autogen/stable/",
+          "install": "https://microsoft.github.io/autogen/",
+          "notes": "Multi-agent framework and development UI; framework prompts/tools are distinct from Agent Skills."
+        },
+        {
+          "name": "OpenAI Agents SDK",
+          "kind": "agent-framework",
+          "integration": "python-js-sdk",
+          "website": "https://openai.github.io/openai-agents-python/",
+          "docs": "https://openai.github.io/openai-agents-python/",
+          "install": "https://openai.github.io/openai-agents-python/",
+          "notes": "Build custom agents; can consume SkillsHub files if developer adds an explicit skill-loader/tool."
+        },
+        {
+          "name": "Google Agent Development Kit",
+          "kind": "agent-framework",
+          "integration": "python-js-java-sdk",
+          "website": "https://google.github.io/adk-docs/",
+          "docs": "https://google.github.io/adk-docs/",
+          "install": "https://google.github.io/adk-docs/",
+          "notes": "Build and orchestrate agents; separate from Gemini CLI local skills."
+        },
+        {
+          "name": "AWS Strands Agents",
+          "kind": "agent-framework",
+          "integration": "python-js-sdk",
+          "website": "https://strandsagents.com/",
+          "docs": "https://strandsagents.com/latest/documentation/",
+          "install": "https://strandsagents.com/",
+          "notes": "Agent SDK for model/tool workflows; add SkillsHub integration in the application layer."
+        },
+        {
+          "name": "Letta",
+          "kind": "agent-memory-platform",
+          "integration": "api-and-sdk",
+          "website": "https://www.letta.com/",
+          "docs": "https://docs.letta.com/",
+          "install": "https://www.letta.com/",
+          "notes": "Stateful agents and memory; not a generic SKILL.md marketplace."
+        },
+        {
+          "name": "Mem0",
+          "kind": "agent-memory-platform",
+          "integration": "api-and-sdk",
+          "website": "https://mem0.ai/",
+          "docs": "https://docs.mem0.ai/",
+          "install": "https://mem0.ai/",
+          "notes": "Memory layer for agents; complementary to local SkillsHub feedback and catalog."
+        }
+      ]
+    },
+    {
+      "id": "ai_code_review_quality",
+      "label": "AI code review, repository intelligence and code quality",
+      "apps": [
+        {
+          "name": "CodeRabbit",
+          "kind": "ai-code-review",
+          "integration": "pull-request-review",
+          "website": "https://coderabbit.ai/",
+          "docs": "https://docs.coderabbit.ai/",
+          "install": "https://coderabbit.ai/",
+          "notes": "AI pull-request review and codebase analysis; not a general-purpose shared Agent Skills host."
+        },
+        {
+          "name": "Qodo",
+          "kind": "ai-code-review",
+          "integration": "ide-and-pull-request",
+          "website": "https://www.qodo.ai/",
+          "docs": "https://docs.qodo.ai/",
+          "install": "https://www.qodo.ai/",
+          "notes": "AI code review and test generation; agent integration and skill loading are separate concerns."
+        },
+        {
+          "name": "Greptile",
+          "kind": "ai-code-review",
+          "integration": "repository-analysis",
+          "website": "https://greptile.com/",
+          "docs": "https://docs.greptile.com/",
+          "install": "https://greptile.com/",
+          "notes": "AI codebase understanding and pull-request review; not a shared skills directory consumer."
+        },
+        {
+          "name": "Graphite",
+          "kind": "developer-platform",
+          "integration": "pull-request-workflow",
+          "website": "https://graphite.dev/",
+          "docs": "https://graphite.dev/docs",
+          "install": "https://graphite.dev/",
+          "notes": "Stacked pull requests and AI review workflows; not a generic Agent Skills host."
+        },
+        {
+          "name": "Snyk Code",
+          "kind": "code-security",
+          "integration": "ide-and-ci",
+          "website": "https://snyk.io/product/snyk-code/",
+          "docs": "https://docs.snyk.io/",
+          "install": "https://snyk.io/",
+          "notes": "Static application security testing; not a skill-loading coding agent."
+        },
+        {
+          "name": "SonarQube",
+          "kind": "code-quality-security",
+          "integration": "ide-and-ci",
+          "website": "https://www.sonarsource.com/products/sonarqube/",
+          "docs": "https://docs.sonarsource.com/sonarqube/",
+          "install": "https://www.sonarsource.com/products/sonarqube/",
+          "notes": "Code quality and security analysis; not a general Agent Skills host."
+        },
+        {
+          "name": "Codacy",
+          "kind": "code-quality-security",
+          "integration": "ide-and-ci",
+          "website": "https://www.codacy.com/",
+          "docs": "https://docs.codacy.com/",
+          "install": "https://www.codacy.com/",
+          "notes": "Code quality and security automation; skills are not natively shared through SkillsHub."
+        }
+      ]
+    },
+    {
+      "id": "model_api_platforms",
+      "label": "Model APIs, inference platforms and model providers",
+      "apps": [
+        {
+          "name": "OpenAI API Platform",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://platform.openai.com/",
+          "docs": "https://platform.openai.com/docs/",
+          "install": "https://platform.openai.com/",
+          "notes": "Model API and developer platform; does not itself consume local Agent Skills."
+        },
+        {
+          "name": "Anthropic Console",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://console.anthropic.com/",
+          "docs": "https://docs.anthropic.com/",
+          "install": "https://console.anthropic.com/",
+          "notes": "Claude API console and model access; distinct from Claude Desktop and Claude Code skill support."
+        },
+        {
+          "name": "Together AI",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://www.together.ai/",
+          "docs": "https://docs.together.ai/",
+          "install": "https://www.together.ai/",
+          "notes": "Hosted inference for open models; connect through supported coding agents."
+        },
+        {
+          "name": "Fireworks AI",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://fireworks.ai/",
+          "docs": "https://docs.fireworks.ai/",
+          "install": "https://fireworks.ai/",
+          "notes": "Hosted model inference and API provider; skill loading belongs to the client agent."
+        },
+        {
+          "name": "GroqCloud",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://groq.com/",
+          "docs": "https://console.groq.com/docs/overview",
+          "install": "https://console.groq.com/",
+          "notes": "Fast hosted inference API; does not directly manage Agent Skills."
+        },
+        {
+          "name": "DeepInfra",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://deepinfra.com/",
+          "docs": "https://deepinfra.com/docs",
+          "install": "https://deepinfra.com/",
+          "notes": "Hosted inference provider for open models; configure in supported clients."
+        },
+        {
+          "name": "Replicate",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://replicate.com/",
+          "docs": "https://replicate.com/docs",
+          "install": "https://replicate.com/",
+          "notes": "Hosted model and workflow execution platform; not an agent skill host."
+        },
+        {
+          "name": "Cerebras Inference",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://www.cerebras.ai/",
+          "docs": "https://inference-docs.cerebras.ai/",
+          "install": "https://cloud.cerebras.ai/",
+          "notes": "Hosted inference service; model/API provider rather than skill manager."
+        },
+        {
+          "name": "SiliconFlow",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://siliconflow.com/",
+          "docs": "https://docs.siliconflow.com/",
+          "install": "https://cloud.siliconflow.com/",
+          "notes": "Model API and inference platform; not a skill-consuming agent."
+        },
+        {
+          "name": "Novita AI",
+          "kind": "model-api-provider",
+          "integration": "api-provider-only",
+          "website": "https://novita.ai/",
+          "docs": "https://novita.ai/docs",
+          "install": "https://novita.ai/",
+          "notes": "Model inference and GPU platform; skill support depends on connected client."
+        }
+      ]
+    },
+    {
+      "id": "desktop_ai_clients",
+      "label": "Additional AI desktop clients and self-hosted chat interfaces",
+      "apps": [
+        {
+          "name": "Msty",
+          "kind": "desktop-ai-client",
+          "integration": "model-runtime-client",
+          "website": "https://msty.app/",
+          "docs": "https://docs.msty.app/",
+          "install": "https://msty.app/",
+          "notes": "Desktop AI workspace for local and cloud model providers; not a general Agent Skills host."
+        },
+        {
+          "name": "LibreChat",
+          "kind": "self-hosted-ai-chat",
+          "integration": "model-runtime-client",
+          "website": "https://www.librechat.ai/",
+          "docs": "https://www.librechat.ai/docs",
+          "install": "https://www.librechat.ai/",
+          "notes": "Open-source self-hosted AI chat interface with tools and integrations; skills are not automatically the same as coding-agent skills."
+        },
+        {
+          "name": "LobeChat",
+          "kind": "ai-chat-client",
+          "integration": "model-runtime-client",
+          "website": "https://lobehub.com/",
+          "docs": "https://lobehub.com/docs",
+          "install": "https://lobehub.com/",
+          "notes": "AI chat client and plugin/tool ecosystem; not a generic SKILL.md consumer."
+        },
+        {
+          "name": "TypingMind",
+          "kind": "ai-chat-client",
+          "integration": "model-runtime-client",
+          "website": "https://www.typingmind.com/",
+          "docs": "https://docs.typingmind.com/",
+          "install": "https://www.typingmind.com/",
+          "notes": "Multi-model chat UI and agent capabilities; app-specific agents/tools differ from shared local skills."
+        },
+        {
+          "name": "Poe",
+          "kind": "ai-chat-platform",
+          "integration": "hosted-app",
+          "website": "https://poe.com/",
+          "docs": "https://creator.poe.com/",
+          "install": "https://poe.com/",
+          "notes": "Hosted multi-model bot platform; no direct shared local skills-folder adapter."
+        },
+        {
+          "name": "AnythingLLM Desktop",
+          "kind": "desktop-ai-client",
+          "integration": "model-runtime-client",
+          "website": "https://anythingllm.com/",
+          "docs": "https://docs.anythingllm.com/",
+          "install": "https://anythingllm.com/",
+          "notes": "Desktop/local knowledge and agent workspace; not a direct shared SKILL.md loader by default."
+        }
+      ]
+    },
+    {
+      "id": "automation_platforms",
+      "label": "More automation, integration and agent workflow platforms",
+      "apps": [
+        {
+          "name": "Make",
+          "kind": "automation-platform",
+          "integration": "api-and-workflows",
+          "website": "https://www.make.com/",
+          "docs": "https://www.make.com/en/help",
+          "install": "https://www.make.com/",
+          "notes": "Visual automation and integrations; can connect agent workflows but does not natively share Agent Skills."
+        },
+        {
+          "name": "Zapier",
+          "kind": "automation-platform",
+          "integration": "api-and-mcp",
+          "website": "https://zapier.com/",
+          "docs": "https://docs.zapier.com/",
+          "install": "https://zapier.com/",
+          "notes": "Workflow automation and MCP offerings; tool integrations are separate from SKILL.md."
+        },
+        {
+          "name": "Relay.app",
+          "kind": "automation-platform",
+          "integration": "api-and-workflows",
+          "website": "https://www.relay.app/",
+          "docs": "https://www.relay.app/docs",
+          "install": "https://www.relay.app/",
+          "notes": "AI workflow automation platform; connector actions are distinct from local Agent Skills."
+        }
+      ]
+    },
+    {
+      "id": "skill_package_managers",
+      "label": "Skill discovery, package managers and cross-agent distribution tools",
+      "apps": [
+        {
+          "name": "Vercel Skills CLI",
+          "kind": "skill-package-manager",
+          "integration": "skill-installer",
+          "website": "https://github.com/vercel-labs/skills",
+          "docs": "https://github.com/vercel-labs/skills#readme",
+          "install": "https://github.com/vercel-labs/skills",
+          "notes": "Cross-agent installer and discovery CLI; integrates skill folders with many coding agents."
+        },
+        {
+          "name": "OpenSkills",
+          "kind": "skill-package-manager",
+          "integration": "skill-installer",
+          "website": "https://github.com/numman-ali/openskills",
+          "docs": "https://github.com/numman-ali/openskills#readme",
+          "install": "https://github.com/numman-ali/openskills",
+          "notes": "Universal skill loader for compatible agents; evaluate its current support list and update model."
+        },
+        {
+          "name": "Hugging Face Skills CLI",
+          "kind": "skill-package-manager",
+          "integration": "skill-installer",
+          "website": "https://huggingface.co/docs/hub/agents-skills",
+          "docs": "https://huggingface.co/docs/hub/agents-skills",
+          "install": "https://huggingface.co/docs/hub/agents-skills",
+          "notes": "Official HF Agent Skills CLI and repository distribution path."
+        },
+        {
+          "name": "MetaHub CLI",
+          "kind": "skill-package-manager",
+          "integration": "external-skill-installer",
+          "website": "https://registry.metahub.ai/",
+          "docs": "https://registry.metahub.ai/",
+          "install": "https://registry.metahub.ai/",
+          "notes": "Third-party cross-harness skill/plugin/MCP registry; optional alternative, review trust, telemetry, license and pinning."
+        }
+      ]
+    },
+    {
+      "id": "ai_creative_media",
+      "label": "AI creative: image, video, voice, music and editing",
+      "apps": [
+        {
+          "name": "Higgsfield",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://higgsfield.ai/",
+          "docs": "https://higgsfield.ai/",
+          "install": "https://higgsfield.ai/",
+          "notes": "AI image/video creation workspace with multiple generation models and creative production tools. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Runway",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://runwayml.com/",
+          "docs": "https://help.runwayml.com/",
+          "install": "https://runwayml.com/",
+          "notes": "AI video generation and editing platform; not a coding-agent skills host. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Kling AI",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://klingai.com/",
+          "docs": "https://klingai.com/",
+          "install": "https://klingai.com/",
+          "notes": "AI image and video generation platform; skill folders do not install into this app. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Google Flow",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://labs.google/fx/tools/flow",
+          "docs": "https://labs.google/fx/tools/flow",
+          "install": "https://labs.google/fx/tools/flow",
+          "notes": "Google AI filmmaking and video creation product; separate from Gemini CLI skills. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Luma Dream Machine",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://lumalabs.ai/dream-machine",
+          "docs": "https://lumalabs.ai/",
+          "install": "https://lumalabs.ai/dream-machine",
+          "notes": "AI video and visual generation platform. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Pika",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://pika.art/",
+          "docs": "https://pika.art/",
+          "install": "https://pika.art/",
+          "notes": "AI video generation and editing platform. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "HeyGen",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://www.heygen.com/",
+          "docs": "https://docs.heygen.com/",
+          "install": "https://www.heygen.com/",
+          "notes": "AI avatar, presenter video and localization platform. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Synthesia",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://www.synthesia.io/",
+          "docs": "https://docs.synthesia.io/",
+          "install": "https://www.synthesia.io/",
+          "notes": "AI avatar and business video creation platform. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "ElevenLabs",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://elevenlabs.io/",
+          "docs": "https://elevenlabs.io/docs",
+          "install": "https://elevenlabs.io/",
+          "notes": "Voice generation, speech and audio tools. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Adobe Firefly",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://firefly.adobe.com/",
+          "docs": "https://helpx.adobe.com/firefly.html",
+          "install": "https://firefly.adobe.com/",
+          "notes": "Adobe generative image, video and creative tools. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Canva Magic Studio",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://www.canva.com/magic/",
+          "docs": "https://www.canva.com/",
+          "install": "https://www.canva.com/magic/",
+          "notes": "AI-assisted design, image, video and presentation workflow. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Midjourney",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://www.midjourney.com/",
+          "docs": "https://docs.midjourney.com/",
+          "install": "https://www.midjourney.com/",
+          "notes": "AI image generation and visual exploration platform. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Krea",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://www.krea.ai/",
+          "docs": "https://www.krea.ai/",
+          "install": "https://www.krea.ai/",
+          "notes": "AI image, video and creative generation workspace. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "PixVerse",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://pixverse.ai/",
+          "docs": "https://pixverse.ai/",
+          "install": "https://pixverse.ai/",
+          "notes": "AI video generation and creative effects platform. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Suno",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://suno.com/",
+          "docs": "https://suno.com/",
+          "install": "https://suno.com/",
+          "notes": "AI music generation platform; not a coding-agent skills host. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Descript",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://www.descript.com/",
+          "docs": "https://help.descript.com/",
+          "install": "https://www.descript.com/",
+          "notes": "AI-assisted audio/video editing, transcription and publishing. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Figma AI",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://www.figma.com/ai/",
+          "docs": "https://help.figma.com/",
+          "install": "https://www.figma.com/ai/",
+          "notes": "AI-assisted interface design and product workflows. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Gamma",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://gamma.app/",
+          "docs": "https://help.gamma.app/",
+          "install": "https://gamma.app/",
+          "notes": "AI presentation, document and web-page creation. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "CapCut",
+          "kind": "ai-creative-media-platform",
+          "integration": "hosted-app-no-shared-agent-skills",
+          "website": "https://www.capcut.com/",
+          "docs": "https://www.capcut.com/",
+          "install": "https://www.capcut.com/",
+          "notes": "Video editing product with AI media features. Not a generic local Agent Skills directory."
+        },
+        {
+          "name": "Sora (discontinued)",
+          "kind": "retired-ai-video-app",
+          "integration": "discontinued-no-current-integration",
+          "website": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+          "docs": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+          "install": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+          "status": "discontinued",
+          "notes": "OpenAI states the Sora web/app experiences ended April 26, 2026 and the API ended September 24, 2026. Included for lifecycle/history awareness only; not an active integration."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "schema_version": 3,
+  "notice": "Skills, rules, MCP servers, connectors, plugins, marketplaces, Powers and workflow nodes are separate capability types. Directory listings are not endorsements or proof of safety. Review permissions, publisher, license and install scripts.",
+  "registries": [
+    {
+      "name": "Official Model Context Protocol Registry",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "type": "mcp-registry",
+      "description": "Official registry for MCP servers and packages."
+    },
+    {
+      "name": "MCP Servers (official GitHub repository)",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "type": "mcp-servers",
+      "description": "Reference MCP servers and examples maintained by the MCP project; review repository status and individual server support."
+    },
+    {
+      "name": "Smithery",
+      "url": "https://smithery.ai/",
+      "type": "mcp-registry",
+      "description": "Directory and tooling for discovering MCP servers and integrations."
+    },
+    {
+      "name": "Glama MCP Servers",
+      "url": "https://glama.ai/mcp/servers",
+      "type": "mcp-registry",
+      "description": "MCP server catalog with metadata and hosting information."
+    },
+    {
+      "name": "mcp.so",
+      "url": "https://mcp.so/",
+      "type": "mcp-directory",
+      "description": "Community index of MCP servers."
+    },
+    {
+      "name": "Awesome MCP Servers",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "type": "curated-mcp-index",
+      "description": "Community-curated MCP server list; entries vary in maintenance and trust."
+    },
+    {
+      "name": "Claude Code Plugins Official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "type": "agent-plugin-marketplace",
+      "description": "Anthropic-maintained Claude Code plugin marketplace repository."
+    },
+    {
+      "name": "Qwen Code Extensions",
+      "url": "https://qwenlm.github.io/qwen-code-docs/en/users/extension/introduction/",
+      "type": "agent-extension-gallery",
+      "description": "Qwen Code extension system can package prompts, MCP servers, subagents, skills and commands."
+    },
+    {
+      "name": "Gemini CLI Extensions Gallery",
+      "url": "https://github.com/topics/gemini-cli-extension",
+      "type": "agent-extension-directory",
+      "description": "Community extension discovery; verify maintainers and code before install."
+    },
+    {
+      "name": "n8n Integrations",
+      "url": "https://n8n.io/integrations/",
+      "type": "workflow-connectors",
+      "description": "Workflow nodes and integrations; not Agent Skills."
+    },
+    {
+      "name": "Composio Tools",
+      "url": "https://composio.dev/",
+      "type": "tool-integration-platform",
+      "description": "Managed tool integrations for agents; permissions, credentials and API scopes require separate setup."
+    },
+    {
+      "name": "MCP Registry GitHub",
+      "url": "https://github.com/modelcontextprotocol/registry",
+      "type": "mcp-registry-source",
+      "description": "Official registry implementation, API specification and publishing protocol."
+    },
+    {
+      "name": "PulseMCP",
+      "url": "https://pulsemcp.com/",
+      "type": "mcp-directory",
+      "description": "MCP server discovery directory."
+    },
+    {
+      "name": "MCPServers.org",
+      "url": "https://mcpservers.org/",
+      "type": "mcp-directory",
+      "description": "Community server directory and guides."
+    },
+    {
+      "name": "MCP Market",
+      "url": "https://mcpmarket.com/",
+      "type": "mcp-directory",
+      "description": "Third-party MCP marketplace."
+    },
+    {
+      "name": "ModelScope MCP Marketplace",
+      "url": "https://modelscope.cn/mcp",
+      "type": "mcp-directory",
+      "description": "MCP server marketplace and related model ecosystem."
+    },
+    {
+      "name": "Cursor Directory MCP",
+      "url": "https://cursor.directory/mcp",
+      "type": "mcp-directory",
+      "description": "Community MCP directory associated with Cursor ecosystem."
+    },
+    {
+      "name": "Pipedream MCP",
+      "url": "https://pipedream.com/mcp",
+      "type": "agent-tool-integration",
+      "description": "Connects agents to app APIs; OAuth and scopes require review."
+    },
+    {
+      "name": "Zapier MCP",
+      "url": "https://zapier.com/mcp",
+      "type": "agent-tool-integration",
+      "description": "Connect AI agents to Zapier actions; review account permissions."
+    },
+    {
+      "name": "n8n community nodes",
+      "url": "https://docs.n8n.io/integrations/community-nodes/",
+      "type": "workflow-extensions",
+      "description": "Third-party workflow packages; supply-chain review is important."
+    },
+    {
+      "name": "Claude Code plugins community",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code",
+      "type": "agent-plugin-index",
+      "description": "Community index of plugins, hooks, commands and skills."
+    },
+    {
+      "name": "Roo Code Marketplace",
+      "url": "https://roocodeinc.github.io/Roo-Code/features/marketplace/",
+      "type": "agent-marketplace",
+      "description": "Modes and MCP marketplace for Roo Code."
+    },
+    {
+      "name": "Kiro Powers",
+      "url": "https://kiro.dev/docs/powers/",
+      "type": "agent-plugin-marketplace",
+      "description": "Bundles MCP tools, skills and knowledge; Kiro-specific distribution."
+    },
+    {
+      "name": "VS Code Customization Marketplace",
+      "url": "https://code.visualstudio.com/docs/agent-customization/agent-skills",
+      "type": "agent-marketplace",
+      "description": "Marketplace and sources for skills, plugins and agent customization; some sources preview/experimental."
+    },
+    {
+      "name": "OpenClaw skills and extensions",
+      "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+      "type": "agent-extension-index",
+      "description": "OpenClaw skill ecosystem index; not every package matches Agent Skills format."
+    },
+    {
+      "name": "Pi extensions",
+      "url": "https://docs.pi.dev/latest/extensions",
+      "type": "agent-extension-docs",
+      "description": "TypeScript extensions can access the agent process privileges; only use trusted code."
+    },
+    {
+      "name": "OpenAI Codex plugins and skills",
+      "url": "https://learn.chatgpt.com/docs/customization/overview",
+      "type": "agent-plugin-docs",
+      "description": "Current documentation for Codex/ChatGPT skills and plugin distribution."
+    },
+    {
+      "name": "Agent Skills specification",
+      "url": "https://agentskills.io/specification",
+      "type": "skills-standard",
+      "description": "Portable skill format reference; not a repository or marketplace."
+    },
+    {
+      "name": "Vercel Skills CLI",
+      "url": "https://github.com/vercel-labs/skills",
+      "type": "skills-installer",
+      "description": "Cross-agent installer; supported agent IDs evolve."
+    },
+    {
+      "name": "OpenSkills universal loader",
+      "url": "https://github.com/numman-ali/openskills",
+      "type": "skills-loader",
+      "description": "Universal skill loader; verify current supported agents and install behavior."
+    },
+    {
+      "name": "Claude Unified Skills Directory",
+      "url": "https://support.claude.com/en/articles/14328846-browse-skills-connectors-and-plugins-in-one-directory",
+      "type": "first-party-skills-and-plugin-directory",
+      "description": "Account UI with Skills, Connectors and Plugins; does not expose a general local bulk-download API."
+    },
+    {
+      "name": "Claude Plugin Submission / Directory",
+      "url": "https://claude.ai/directory/manage",
+      "type": "first-party-plugin-publishing-directory",
+      "description": "Third-party plugins are submitted through the product directory; the official GitHub repo is now focused on Anthropic plugins."
+    },
+    {
+      "name": "Cursor Marketplace",
+      "url": "https://cursor.com/marketplace",
+      "type": "ide-plugin-marketplace",
+      "description": "Official marketplace for plugins, automations and agent templates; plugin packaging may be required to deliver skills."
+    },
+    {
+      "name": "GitHub Copilot Plugins",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-in-the-ide/customize-copilot/extend-copilot-with-tools-and-context/using-plugins",
+      "type": "agent-plugin-marketplace",
+      "description": "Install plugins from marketplace, Git repository or local folder; plugin components vary."
+    },
+    {
+      "name": "Kiro Powers",
+      "url": "https://kiro.dev/powers/",
+      "type": "agent-power-marketplace",
+      "description": "Bundles MCP tools, Agent Skills, steering and hooks; distinct from standalone Agent Skills."
+    },
+    {
+      "name": "Kiro Skills",
+      "url": "https://kiro.dev/docs/skills/",
+      "type": "agent-skills-import",
+      "description": "Portable skills with global/workspace scopes, GitHub and local-folder import."
+    },
+    {
+      "name": "JetBrains Junie Agent Skills",
+      "url": "https://junie.jetbrains.com/docs/agent-skills.html",
+      "type": "ide-agent-skills",
+      "description": "Supports .agents/skills, .junie/skills, custom paths and extension-provided skills."
+    },
+    {
+      "name": "Gemini CLI Agent Skills",
+      "url": "https://geminicli.com/docs/cli/using-agent-skills/",
+      "type": "terminal-agent-skills",
+      "description": "Official Agent Skills lifecycle and CLI discovery behavior."
+    },
+    {
+      "name": "Hugging Face Skills",
+      "url": "https://huggingface.co/docs/hub/agents-skills",
+      "type": "model-hub-agent-skills",
+      "description": "Official AI/ML Agent Skills with hf skills add and cross-agent install notes."
+    },
+    {
+      "name": "GitHub Copilot CLI Plugin Storage",
+      "url": "https://code.visualstudio.com/docs/agent-customization/agent-plugins",
+      "type": "agent-plugin-local-install",
+      "description": "Copilot CLI installed plugins can be discovered by VS Code under user plugin storage."
+    },
+    {
+      "name": "OpenAI Codex Plugins",
+      "url": "https://developers.openai.com/codex/plugins/",
+      "type": "agent-plugin-directory",
+      "description": "Codex plugin components and marketplace documentation; separate from raw SKILL.md imports."
+    },
+    {
+      "name": "HOL Plugin Registry",
+      "url": "https://hol.org/plugins",
+      "type": "plugin-and-mcp-directory",
+      "description": "Cross-agent plugins and MCP entries with scanner/trust metadata; a scanner score is not a guarantee."
+    },
+    {
+      "name": "Agent Plugins Directory",
+      "url": "https://agentpluginsdirectory.com/marketplace",
+      "type": "agent-plugin-directory",
+      "description": "Schema-indexed Agent Plugins, skills and MCP packages; validation only verifies manifest conformance."
+    },
+    {
+      "name": "MetaHub Registry",
+      "url": "https://registry.metahub.ai/",
+      "type": "skills-plugin-mcp-registry",
+      "description": "Alternative cross-harness catalog and installer; use only after reviewing pinning, terms, telemetry and trust model."
+    },
+    {
+      "name": "KitScout",
+      "url": "https://kitscout.dev/",
+      "type": "mcp-and-agent-skills-search",
+      "description": "Search index spanning official MCP registry, Claude Code plugin sources and public GitHub skill repositories."
+    },
+    {
+      "name": "Ext Ops Panel",
+      "url": "https://extops.dev/plugins",
+      "type": "cross-marketplace-index",
+      "description": "Aggregated plugin marketplace index; overlaps across storefronts are possible."
+    }
+  ]
+}
